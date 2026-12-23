@@ -179872,3 +179872,1023 @@
 2026-12-22 03:28:46,116 [INFO] signals_history.json scritto: 545 ticker
 2026-12-22 03:28:46,116 [INFO] === FINE in 232s · OK:531 SKIP:170 ERR:0 ===
 2026-12-22 03:28:46,116 [INFO] Regime distribution: {'SLANCIO': 1, 'LATERALE': 278, 'RIBASSO': 51, 'SALITA': 74, 'TRANSIZIONE': 127}
+2026-12-23 02:40:56,159 [INFO] === RAPTOR SCANNER v2 START 2026-12-23 03:40 CET ===
+2026-12-23 02:40:56,161 [INFO] Universe caricato: 701 ticker
+2026-12-23 02:40:56,161 [INFO] Avvio scansione 701 ticker con 10 thread...
+2026-12-23 02:40:56,245 [WARNING] 2GOL.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/2GOL.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:40:56,248 [WARNING] 2BUL.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/2BUL.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:40:56,248 [WARNING] 3JPL.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3JPL.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:40:56,249 [WARNING] 3DAL.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3DAL.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:40:56,250 [WARNING] 2QQL.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/2QQL.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:40:56,289 [WARNING] 3LAD.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3LAD.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:40:56,298 [INFO] [2/701] 3GOL.MI → RANGING score:10 H60:0.39 regime:RIBASSO
+2026-12-23 02:40:56,302 [WARNING] 3LBA.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3LBA.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:40:56,335 [INFO] [3/701] 3LAP.MI → SELL score:41 H60:0.17 regime:LATERALE
+2026-12-23 02:40:56,364 [INFO] [4/701] 3LAM.MI → RANGING score:19 H60:0.157 regime:LATERALE
+2026-12-23 02:40:56,414 [WARNING] 3LGO.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3LGO.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:40:56,415 [INFO] [5/701] 3LCO.MI → RANGING score:15 H60:0.219 regime:RIBASSO
+2026-12-23 02:40:56,423 [WARNING] 3LJP.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3LJP.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:40:56,528 [WARNING] 3LMT.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3LMT.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:40:58,303 [WARNING] 2GOL.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/2GOL.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:40:58,309 [WARNING] 3JPL.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3JPL.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:40:58,310 [WARNING] 2BUL.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/2BUL.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:40:58,317 [WARNING] 2QQL.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/2QQL.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:40:58,323 [WARNING] 3DAL.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3DAL.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:40:58,358 [WARNING] 3LBA.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3LBA.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:40:58,382 [WARNING] 3LAD.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3LAD.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:40:58,482 [WARNING] 3LJP.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3LJP.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:40:58,503 [WARNING] 3LGO.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3LGO.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:40:58,819 [WARNING] 3LMT.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3LMT.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:41:02,368 [WARNING] 2BUL.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/2BUL.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:41:02,370 [WARNING] 3JPL.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3JPL.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:41:02,372 [WARNING] 2GOL.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/2GOL.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:41:02,380 [WARNING] 2QQL.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/2QQL.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:41:02,381 [WARNING] 3DAL.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3DAL.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:41:02,424 [WARNING] 3LBA.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3LBA.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:41:02,435 [WARNING] 3LAD.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3LAD.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:41:02,534 [WARNING] 3LJP.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3LJP.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:41:02,557 [WARNING] 3LGO.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3LGO.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:41:02,907 [WARNING] 3LMT.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3LMT.MI?interval=1d&period1=1734921656&period2=1797993656&events=history&includeAdjustedClose=true
+2026-12-23 02:41:08,439 [WARNING] 3SAM.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3SAM.MI?interval=1d&period1=1734921668&period2=1797993668&events=history&includeAdjustedClose=true
+2026-12-23 02:41:08,478 [INFO] [15/701] 3LNV.MI → SELL score:22 H60:0.422 regime:RIBASSO
+2026-12-23 02:41:08,498 [WARNING] 3SGO.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3SGO.MI?interval=1d&period1=1734921668&period2=1797993668&events=history&includeAdjustedClose=true
+2026-12-23 02:41:08,534 [INFO] [16/701] 3OIL.MI → RANGING score:17 H60:0.563 regime:RIBASSO
+2026-12-23 02:41:08,546 [INFO] [18/701] 3LTS.MI → SELL score:29 H60:0.155 regime:LATERALE
+2026-12-23 02:41:08,578 [WARNING] 3SML.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3SML.MI?interval=1d&period1=1734921668&period2=1797993668&events=history&includeAdjustedClose=true
+2026-12-23 02:41:08,609 [INFO] [20/701] 3SAP.MI → BUY1 score:25 H60:0.227 regime:LATERALE
+2026-12-23 02:41:08,610 [INFO] [21/701] 3SIL.MI → SELL score:15 H60:0.329 regime:RIBASSO
+2026-12-23 02:41:08,647 [WARNING] 3SMT.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3SMT.MI?interval=1d&period1=1734921668&period2=1797993668&events=history&includeAdjustedClose=true
+2026-12-23 02:41:08,704 [INFO] [23/701] 3USL.MI → SELL score:44 H60:0.215 regime:RIBASSO
+2026-12-23 02:41:08,768 [INFO] [24/701] 3SNV.MI → RANGING score:70 H60:0.47 regime:RIBASSO
+2026-12-23 02:41:08,769 [INFO] [25/701] 3USS.MI → RANGING score:27 H60:0.184 regime:SALITA
+2026-12-23 02:41:08,800 [INFO] [26/701] 3STS.MI → SELL score:88 H60:0.105 regime:LATERALE
+2026-12-23 02:41:08,830 [INFO] [27/701] 600X.MI → SELL score:17 H60:0.278 regime:LATERALE
+2026-12-23 02:41:08,864 [INFO] [28/701] 7USH.DE → SELL score:33 H60:0.341 regime:LATERALE
+2026-12-23 02:41:08,871 [WARNING] AAP2.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/AAP2.MI?interval=1d&period1=1734921668&period2=1797993668&events=history&includeAdjustedClose=true
+2026-12-23 02:41:08,931 [INFO] [30/701] ACT20.MI → RANGING score:51 H60:0.14 regime:LATERALE
+2026-12-23 02:41:08,990 [INFO] [31/701] ACT60.MI → WATCH score:66 H60:0.129 regime:TRANSIZIONE
+2026-12-23 02:41:08,996 [INFO] [32/701] ACTEQ.MI → WATCH score:59 H60:0.177 regime:LATERALE
+2026-12-23 02:41:09,015 [INFO] [33/701] A01U.MI → SELL score:28 H60:0.38 regime:SALITA
+2026-12-23 02:41:09,051 [INFO] [34/701] ACWI.MI → WATCH score:55 H60:0.179 regime:LATERALE
+2026-12-23 02:41:09,084 [INFO] [35/701] ADLU.MI → SELL score:68 H60:0.24 regime:SALITA
+2026-12-23 02:41:09,097 [WARNING] AERO.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/AERO.DE?interval=1d&period1=1734921669&period2=1797993669&events=history&includeAdjustedClose=true
+2026-12-23 02:41:09,133 [INFO] [36/701] ADS.DE → SELL score:43 H60:0.57 regime:RIBASSO
+2026-12-23 02:41:09,167 [INFO] [37/701] AEGE.MI → SELL score:49 H60:0.269 regime:LATERALE
+2026-12-23 02:41:09,200 [INFO] [38/701] AGEB.MI → BUY2 score:70 H60:0.118 regime:SALITA
+2026-12-23 02:41:09,234 [INFO] [39/701] AGED.MI → SELL score:20 H60:0.229 regime:LATERALE
+2026-12-23 02:41:09,235 [WARNING] AGES.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/AGES.MI?interval=1d&period1=1734921669&period2=1797993669&events=history&includeAdjustedClose=true
+2026-12-23 02:41:09,288 [WARNING] AGRI.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/AGRI.DE?interval=1d&period1=1734921669&period2=1797993669&events=history&includeAdjustedClose=true
+2026-12-23 02:41:09,289 [INFO] [40/701] AGGH.MI → RANGING score:52 H60:0.37 regime:TRANSIZIONE
+2026-12-23 02:41:09,321 [INFO] [41/701] AI4UJ.MI → BUY2 score:82 H60:0.484 regime:TRANSIZIONE
+2026-12-23 02:41:09,379 [WARNING] AIAI.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/AIAI.DE?interval=1d&period1=1734921669&period2=1797993669&events=history&includeAdjustedClose=true
+2026-12-23 02:41:09,416 [INFO] [42/701] AIAA.MI → SELL score:14 H60:0.322 regime:LATERALE
+2026-12-23 02:41:09,514 [INFO] [43/701] AIAI.MI → RANGING score:52 H60:0.27 regime:LATERALE
+2026-12-23 02:41:09,603 [INFO] [44/701] AICU.MI → BUY3 score:84 H60:0.195 regime:SALITA
+2026-12-23 02:41:09,706 [INFO] [45/701] AIGA.MI → SELL score:25 H60:0.603 regime:LATERALE
+2026-12-23 02:41:09,798 [INFO] [46/701] AIGC.MI → WATCH score:50 H60:0.511 regime:TRANSIZIONE
+2026-12-23 02:41:09,892 [INFO] [47/701] AIGE.MI → RANGING score:24 H60:0.498 regime:LATERALE
+2026-12-23 02:41:09,980 [INFO] [48/701] AIGG.MI → SELL score:18 H60:0.683 regime:TRANSIZIONE
+2026-12-23 02:41:10,073 [INFO] [49/701] AIGI.MI → SELL score:16 H60:0.342 regime:LATERALE
+2026-12-23 02:41:10,168 [INFO] [50/701] AIGL.MI → RANGING score:61 H60:0.554 regime:LATERALE
+2026-12-23 02:41:10,259 [INFO] [51/701] AIGO.MI → SELL score:18 H60:0.513 regime:RIBASSO
+2026-12-23 02:41:10,348 [INFO] [52/701] AIGP.MI → SELL score:35 H60:0.359 regime:LATERALE
+2026-12-23 02:41:10,439 [INFO] [53/701] AIGS.MI → RANGING score:68 H60:0.533 regime:LATERALE
+2026-12-23 02:41:10,497 [WARNING] 3SAM.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3SAM.MI?interval=1d&period1=1734921668&period2=1797993668&events=history&includeAdjustedClose=true
+2026-12-23 02:41:10,535 [INFO] [54/701] AINF.MI → RANGING score:51 H60:0.295 regime:LATERALE
+2026-12-23 02:41:10,567 [WARNING] 3SGO.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3SGO.MI?interval=1d&period1=1734921668&period2=1797993668&events=history&includeAdjustedClose=true
+2026-12-23 02:41:10,646 [WARNING] 3SML.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3SML.MI?interval=1d&period1=1734921668&period2=1797993668&events=history&includeAdjustedClose=true
+2026-12-23 02:41:10,711 [INFO] [55/701] AIQE.MI → RANGING score:52 H60:0.318 regime:LATERALE
+2026-12-23 02:41:10,711 [WARNING] 3SMT.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3SMT.MI?interval=1d&period1=1734921668&period2=1797993668&events=history&includeAdjustedClose=true
+2026-12-23 02:41:10,806 [INFO] [56/701] ALAT.MI → SELL score:21 H60:0.45 regime:TRANSIZIONE
+2026-12-23 02:41:10,928 [WARNING] AAP2.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/AAP2.MI?interval=1d&period1=1734921668&period2=1797993668&events=history&includeAdjustedClose=true
+2026-12-23 02:41:11,032 [INFO] [57/701] ALUM.MI → SELL score:15 H60:0.293 regime:LATERALE
+2026-12-23 02:41:11,088 [WARNING] AMZ2.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/AMZ2.MI?interval=1d&period1=1734921671&period2=1797993671&events=history&includeAdjustedClose=true
+2026-12-23 02:41:11,154 [WARNING] AERO.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/AERO.DE?interval=1d&period1=1734921669&period2=1797993669&events=history&includeAdjustedClose=true
+2026-12-23 02:41:11,295 [WARNING] AGES.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/AGES.MI?interval=1d&period1=1734921669&period2=1797993669&events=history&includeAdjustedClose=true
+2026-12-23 02:41:11,345 [WARNING] AGRI.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/AGRI.DE?interval=1d&period1=1734921669&period2=1797993669&events=history&includeAdjustedClose=true
+2026-12-23 02:41:11,460 [WARNING] AIAI.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/AIAI.DE?interval=1d&period1=1734921669&period2=1797993669&events=history&includeAdjustedClose=true
+2026-12-23 02:41:13,158 [WARNING] AMZ2.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/AMZ2.MI?interval=1d&period1=1734921671&period2=1797993671&events=history&includeAdjustedClose=true
+2026-12-23 02:41:14,562 [WARNING] 3SAM.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3SAM.MI?interval=1d&period1=1734921668&period2=1797993668&events=history&includeAdjustedClose=true
+2026-12-23 02:41:14,625 [WARNING] 3SGO.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3SGO.MI?interval=1d&period1=1734921668&period2=1797993668&events=history&includeAdjustedClose=true
+2026-12-23 02:41:14,749 [WARNING] 3SML.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3SML.MI?interval=1d&period1=1734921668&period2=1797993668&events=history&includeAdjustedClose=true
+2026-12-23 02:41:14,783 [WARNING] 3SMT.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/3SMT.MI?interval=1d&period1=1734921668&period2=1797993668&events=history&includeAdjustedClose=true
+2026-12-23 02:41:14,990 [WARNING] AAP2.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/AAP2.MI?interval=1d&period1=1734921668&period2=1797993668&events=history&includeAdjustedClose=true
+2026-12-23 02:41:15,216 [WARNING] AERO.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/AERO.DE?interval=1d&period1=1734921669&period2=1797993669&events=history&includeAdjustedClose=true
+2026-12-23 02:41:15,349 [WARNING] AGES.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/AGES.MI?interval=1d&period1=1734921669&period2=1797993669&events=history&includeAdjustedClose=true
+2026-12-23 02:41:15,401 [WARNING] AGRI.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/AGRI.DE?interval=1d&period1=1734921669&period2=1797993669&events=history&includeAdjustedClose=true
+2026-12-23 02:41:15,529 [WARNING] AIAI.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/AIAI.DE?interval=1d&period1=1734921669&period2=1797993669&events=history&includeAdjustedClose=true
+2026-12-23 02:41:17,263 [WARNING] AMZ2.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/AMZ2.MI?interval=1d&period1=1734921671&period2=1797993671&events=history&includeAdjustedClose=true
+2026-12-23 02:41:20,662 [INFO] [60/701] ANAU.MI → RANGING score:53 H60:0.246 regime:LATERALE
+2026-12-23 02:41:20,743 [INFO] [61/701] APEX.MI → BUY1 score:61 H60:0.228 regime:LATERALE
+2026-12-23 02:41:20,775 [INFO] [63/701] AQWA.MI → SELL score:20 H60:0.1 regime:RIBASSO
+2026-12-23 02:41:20,898 [INFO] [65/701] ARMR.MI → RANGING score:25 H60:0.482 regime:LATERALE
+2026-12-23 02:41:20,899 [INFO] [66/701] ARMI.MI → RANGING score:13 H60:0.461 regime:TRANSIZIONE
+2026-12-23 02:41:20,934 [INFO] [67/701] ASRD.MI → RANGING score:14 H60:0.425 regime:TRANSIZIONE
+2026-12-23 02:41:20,963 [INFO] [68/701] AT1.MI → BUY1 score:10 H60:0.264 regime:SALITA
+2026-12-23 02:41:21,022 [WARNING] AURA.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/AURA.MI?interval=1d&period1=1734921680&period2=1797993680&events=history&includeAdjustedClose=true
+2026-12-23 02:41:21,032 [INFO] [70/701] AUCO.MI → SELL score:20 H60:0.261 regime:LATERALE
+2026-12-23 02:41:21,055 [WARNING] AUTM.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/AUTM.DE?interval=1d&period1=1734921680&period2=1797993680&events=history&includeAdjustedClose=true
+2026-12-23 02:41:21,062 [INFO] [71/701] AUHEUA.MI → SELL score:25 H60:0.167 regime:TRANSIZIONE
+2026-12-23 02:41:21,094 [INFO] [72/701] BATT.MI → BUY1 score:61 H60:0.346 regime:TRANSIZIONE
+2026-12-23 02:41:21,145 [WARNING] BCOM.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/BCOM.DE?interval=1d&period1=1734921681&period2=1797993681&events=history&includeAdjustedClose=true
+2026-12-23 02:41:21,177 [INFO] [73/701] BBTR.MI → BUY3 score:84 H60:0.111 regime:SALITA
+2026-12-23 02:41:21,209 [INFO] [74/701] BCHN.MI → RANGING score:54 H60:0.182 regime:TRANSIZIONE
+2026-12-23 02:41:21,274 [WARNING] BFIV.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/BFIV.MI?interval=1d&period1=1734921681&period2=1797993681&events=history&includeAdjustedClose=true
+2026-12-23 02:41:21,302 [INFO] [76/701] BENE.MI → SELL score:30 H60:0.535 regime:RIBASSO
+2026-12-23 02:41:21,334 [INFO] [77/701] BEI.DE → SELL score:32 H60:0.362 regime:LATERALE
+2026-12-23 02:41:21,382 [WARNING] BGRN.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/BGRN.MI?interval=1d&period1=1734921681&period2=1797993681&events=history&includeAdjustedClose=true
+2026-12-23 02:41:21,394 [WARNING] BIODV.MI: attempt 1 — 'timestamp'
+2026-12-23 02:41:21,441 [INFO] [80/701] BIOT.MI → SELL score:41 H60:0.216 regime:TRANSIZIONE
+2026-12-23 02:41:21,506 [INFO] [81/701] BKCH.MI → RANGING score:14 H60:0.117 regime:RIBASSO
+2026-12-23 02:41:21,550 [INFO] [83/701] BLTH.MI → SELL score:8 H60:0.161 regime:RIBASSO
+2026-12-23 02:41:21,610 [INFO] [84/701] BNK.MI → SELL score:16 H60:0.272 regime:TRANSIZIONE
+2026-12-23 02:41:21,644 [INFO] [85/701] BNKE.MI → SELL score:15 H60:0.468 regime:RIBASSO
+2026-12-23 02:41:21,675 [INFO] [86/701] BOLD.DE → SELL score:24 H60:0.393 regime:RIBASSO
+2026-12-23 02:41:21,694 [WARNING] BOTZ.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/BOTZ.DE?interval=1d&period1=1734921681&period2=1797993681&events=history&includeAdjustedClose=true
+2026-12-23 02:41:21,764 [INFO] [87/701] BRENT.MI → SELL score:27 H60:0.524 regime:LATERALE
+2026-12-23 02:41:21,796 [INFO] [88/701] BOTZ.MI → RANGING score:54 H60:0.337 regime:LATERALE
+2026-12-23 02:41:21,879 [INFO] [89/701] BRES.MI → SELL score:15 H60:0.302 regime:RIBASSO
+2026-12-23 02:41:21,913 [INFO] [90/701] BRIJ.MI → SELL score:33 H60:0.471 regime:RIBASSO
+2026-12-23 02:41:22,008 [INFO] [92/701] BRNT.MI → RANGING score:50 H60:0.532 regime:LATERALE
+2026-12-23 02:41:22,104 [INFO] [94/701] BTC.MI → SELL score:24 H60:0.12 regime:RIBASSO
+2026-12-23 02:41:22,202 [INFO] [95/701] BTECH.MI → RANGING score:58 H60:0.317 regime:LATERALE
+2026-12-23 02:41:22,236 [INFO] [96/701] BTP10.MI → SELL score:44 H60:0.239 regime:SALITA
+2026-12-23 02:41:22,284 [WARNING] BTPS.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/BTPS.MI?interval=1d&period1=1734921682&period2=1797993682&events=history&includeAdjustedClose=true
+2026-12-23 02:41:22,331 [INFO] [97/701] BUG.MI → RANGING score:53 H60:0.424 regime:SALITA
+2026-12-23 02:41:22,427 [INFO] [98/701] C40.MI → SELL score:19 H60:0.37 regime:LATERALE
+2026-12-23 02:41:22,521 [INFO] [99/701] CARB.MI → RANGING score:64 H60:0.357 regime:LATERALE
+2026-12-23 02:41:22,610 [INFO] [100/701] CAUT.MI → RANGING score:10 H60:0.244 regime:LATERALE
+2026-12-23 02:41:22,749 [INFO] [101/701] CBK.DE → BUY1 score:77 H60:0.624 regime:RIBASSO
+2026-12-23 02:41:22,839 [INFO] [102/701] CBSUSA.MI → BUY2 score:73 H60:0.154 regime:SALITA
+2026-12-23 02:41:22,973 [INFO] [103/701] CBUH.DE → SELL score:31 H60:0.295 regime:LATERALE
+2026-12-23 02:41:23,094 [WARNING] AURA.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/AURA.MI?interval=1d&period1=1734921680&period2=1797993680&events=history&includeAdjustedClose=true
+2026-12-23 02:41:23,110 [INFO] [104/701] CEB1.DE → RANGING score:20 H60:0.263 regime:TRANSIZIONE
+2026-12-23 02:41:23,168 [WARNING] AUTM.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/AUTM.DE?interval=1d&period1=1734921680&period2=1797993680&events=history&includeAdjustedClose=true
+2026-12-23 02:41:23,199 [INFO] [105/701] CEB4.DE → SELL score:16 H60:0.173 regime:LATERALE
+2026-12-23 02:41:23,208 [WARNING] BCOM.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/BCOM.DE?interval=1d&period1=1734921681&period2=1797993681&events=history&includeAdjustedClose=true
+2026-12-23 02:41:23,253 [WARNING] CHIP.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/CHIP.DE?interval=1d&period1=1734921683&period2=1797993683&events=history&includeAdjustedClose=true
+2026-12-23 02:41:23,333 [WARNING] BFIV.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/BFIV.MI?interval=1d&period1=1734921681&period2=1797993681&events=history&includeAdjustedClose=true
+2026-12-23 02:41:23,370 [INFO] [107/701] CHIP.MI → RANGING score:53 H60:0.189 regime:TRANSIZIONE
+2026-12-23 02:41:23,450 [WARNING] BGRN.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/BGRN.MI?interval=1d&period1=1734921681&period2=1797993681&events=history&includeAdjustedClose=true
+2026-12-23 02:41:23,461 [INFO] [108/701] CHM.MI → SELL score:20 H60:0.307 regime:LATERALE
+2026-12-23 02:41:23,462 [WARNING] BIODV.MI: attempt 2 — 'timestamp'
+2026-12-23 02:41:23,515 [WARNING] CHRG.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/CHRG.DE?interval=1d&period1=1734921683&period2=1797993683&events=history&includeAdjustedClose=true
+2026-12-23 02:41:23,761 [WARNING] BOTZ.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/BOTZ.DE?interval=1d&period1=1734921681&period2=1797993681&events=history&includeAdjustedClose=true
+2026-12-23 02:41:24,338 [WARNING] BTPS.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/BTPS.MI?interval=1d&period1=1734921682&period2=1797993682&events=history&includeAdjustedClose=true
+2026-12-23 02:41:25,315 [WARNING] CHIP.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/CHIP.DE?interval=1d&period1=1734921683&period2=1797993683&events=history&includeAdjustedClose=true
+2026-12-23 02:41:25,571 [WARNING] CHRG.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/CHRG.DE?interval=1d&period1=1734921683&period2=1797993683&events=history&includeAdjustedClose=true
+2026-12-23 02:41:27,147 [WARNING] AURA.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/AURA.MI?interval=1d&period1=1734921680&period2=1797993680&events=history&includeAdjustedClose=true
+2026-12-23 02:41:27,225 [WARNING] AUTM.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/AUTM.DE?interval=1d&period1=1734921680&period2=1797993680&events=history&includeAdjustedClose=true
+2026-12-23 02:41:27,273 [WARNING] BCOM.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/BCOM.DE?interval=1d&period1=1734921681&period2=1797993681&events=history&includeAdjustedClose=true
+2026-12-23 02:41:27,392 [WARNING] BFIV.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/BFIV.MI?interval=1d&period1=1734921681&period2=1797993681&events=history&includeAdjustedClose=true
+2026-12-23 02:41:27,529 [WARNING] BIODV.MI: attempt 3 — 'timestamp'
+2026-12-23 02:41:27,531 [WARNING] BGRN.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/BGRN.MI?interval=1d&period1=1734921681&period2=1797993681&events=history&includeAdjustedClose=true
+2026-12-23 02:41:27,819 [WARNING] BOTZ.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/BOTZ.DE?interval=1d&period1=1734921681&period2=1797993681&events=history&includeAdjustedClose=true
+2026-12-23 02:41:28,438 [WARNING] BTPS.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/BTPS.MI?interval=1d&period1=1734921682&period2=1797993682&events=history&includeAdjustedClose=true
+2026-12-23 02:41:29,366 [WARNING] CHIP.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/CHIP.DE?interval=1d&period1=1734921683&period2=1797993683&events=history&includeAdjustedClose=true
+2026-12-23 02:41:29,623 [WARNING] CHRG.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/CHRG.DE?interval=1d&period1=1734921683&period2=1797993683&events=history&includeAdjustedClose=true
+2026-12-23 02:41:33,244 [INFO] [111/701] CIBR.MI → RANGING score:63 H60:0.464 regime:SALITA
+2026-12-23 02:41:33,340 [INFO] [113/701] CIT.MI → RANGING score:61 H60:0.312 regime:LATERALE
+2026-12-23 02:41:33,381 [INFO] [114/701] CLOD.DE → WATCH score:65 H60:0.158 regime:TRANSIZIONE
+2026-12-23 02:41:33,415 [INFO] [116/701] CLIP.MI → BUY3 score:85 H60:0.399 regime:SALITA
+2026-12-23 02:41:33,449 [INFO] [117/701] CLOU.MI → RANGING score:36 H60:0.489 regime:LATERALE
+2026-12-23 02:41:33,511 [INFO] [118/701] CMOD.MI → WATCH score:52 H60:0.468 regime:TRANSIZIONE
+2026-12-23 02:41:33,512 [WARNING] COIN2.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/COIN2.MI?interval=1d&period1=1734921693&period2=1797993693&events=history&includeAdjustedClose=true
+2026-12-23 02:41:33,551 [INFO] [121/701] COFF.MI → BUY3 score:88 H60:0.401 regime:LATERALE
+2026-12-23 02:41:33,586 [INFO] [122/701] CO2.MI → BUY1 score:73 H60:0.513 regime:RIBASSO
+2026-12-23 02:41:33,622 [INFO] [123/701] COMO.MI → WATCH score:51 H60:0.405 regime:LATERALE
+2026-12-23 02:41:33,678 [INFO] [124/701] COPA.MI → RANGING score:16 H60:0.442 regime:RIBASSO
+2026-12-23 02:41:33,711 [INFO] [125/701] COPX.MI → SELL score:11 H60:0.356 regime:TRANSIZIONE
+2026-12-23 02:41:33,772 [INFO] [126/701] COPM.MI → SELL score:11 H60:0.348 regime:TRANSIZIONE
+2026-12-23 02:41:33,774 [INFO] [127/701] CORN.MI → SELL score:16 H60:0.636 regime:LATERALE
+2026-12-23 02:41:33,805 [INFO] [128/701] COTN.MI → RANGING score:15 H60:0.533 regime:SALITA
+2026-12-23 02:41:33,838 [INFO] [130/701] CROP.MI → SELL score:18 H60:0.22 regime:LATERALE
+2026-12-23 02:41:33,849 [WARNING] CSPX.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/CSPX.MI?interval=1d&period1=1734921693&period2=1797993693&events=history&includeAdjustedClose=true
+2026-12-23 02:41:33,851 [WARNING] CSH2.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/CSH2.MI?interval=1d&period1=1734921693&period2=1797993693&events=history&includeAdjustedClose=true
+2026-12-23 02:41:33,898 [INFO] [131/701] CRUD.MI → RANGING score:63 H60:0.55 regime:TRANSIZIONE
+2026-12-23 02:41:33,938 [INFO] [132/701] CSSPX.MI → WATCH score:53 H60:0.181 regime:LATERALE
+2026-12-23 02:41:34,000 [INFO] [133/701] CSUS.MI → WATCH score:48 H60:0.181 regime:LATERALE
+2026-12-23 02:41:34,001 [INFO] [134/701] CTEK.MI → SELL score:23 H60:0.245 regime:TRANSIZIONE
+2026-12-23 02:41:34,036 [INFO] [135/701] CURE.MI → BUY1 score:69 H60:0.436 regime:LATERALE
+2026-12-23 02:41:34,068 [WARNING] CUSA.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/CUSA.MI?interval=1d&period1=1734921693&period2=1797993693&events=history&includeAdjustedClose=true
+2026-12-23 02:41:34,093 [WARNING] CYBE.DE: attempt 1 — 'timestamp'
+2026-12-23 02:41:34,124 [INFO] [136/701] CW8.MI → SELL score:40 H60:0.188 regime:LATERALE
+2026-12-23 02:41:34,157 [INFO] [137/701] CYBR.MI → RANGING score:52 H60:0.413 regime:TRANSIZIONE
+2026-12-23 02:41:34,248 [INFO] [138/701] D5BI.DE → SELL score:19 H60:0.395 regime:LATERALE
+2026-12-23 02:41:34,265 [WARNING] DAPP.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DAPP.DE?interval=1d&period1=1734921694&period2=1797993694&events=history&includeAdjustedClose=true
+2026-12-23 02:41:34,341 [INFO] [139/701] DAPP.MI → SELL score:14 H60:0.105 regime:RIBASSO
+2026-12-23 02:41:34,506 [INFO] [141/701] DB1.DE → RANGING score:21 H60:0.429 regime:TRANSIZIONE
+2026-12-23 02:41:34,540 [INFO] [142/701] DBZB.DE → WATCH score:72 H60:0.312 regime:SALITA
+2026-12-23 02:41:34,592 [WARNING] DFEN.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DFEN.MI?interval=1d&period1=1734921694&period2=1797993694&events=history&includeAdjustedClose=true
+2026-12-23 02:41:34,617 [INFO] [143/701] DEFS.MI → BUY1 score:72 H60:0.39 regime:TRANSIZIONE
+2026-12-23 02:41:34,715 [INFO] [144/701] DFNS.MI → RANGING score:44 H60:0.473 regime:TRANSIZIONE
+2026-12-23 02:41:34,800 [INFO] [145/701] DFSV.DE → RANGING score:10 H60:0.501 regime:TRANSIZIONE
+2026-12-23 02:41:34,910 [INFO] [146/701] DJE.MI → SELL score:17 H60:0.262 regime:LATERALE
+2026-12-23 02:41:34,966 [WARNING] DNA.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DNA.MI?interval=1d&period1=1734921694&period2=1797993694&events=history&includeAdjustedClose=true
+2026-12-23 02:41:35,465 [INFO] [148/701] DOCT.MI → RANGING score:71 H60:0.375 regime:LATERALE
+2026-12-23 02:41:35,559 [WARNING] DRIV.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DRIV.DE?interval=1d&period1=1734921695&period2=1797993695&events=history&includeAdjustedClose=true
+2026-12-23 02:41:35,584 [WARNING] COIN2.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/COIN2.MI?interval=1d&period1=1734921693&period2=1797993693&events=history&includeAdjustedClose=true
+2026-12-23 02:41:35,720 [INFO] [150/701] DRVE.MI → SELL score:38 H60:0.285 regime:LATERALE
+2026-12-23 02:41:35,779 [WARNING] DTLA.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DTLA.MI?interval=1d&period1=1734921695&period2=1797993695&events=history&includeAdjustedClose=true
+2026-12-23 02:41:35,910 [WARNING] CSH2.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/CSH2.MI?interval=1d&period1=1734921693&period2=1797993693&events=history&includeAdjustedClose=true
+2026-12-23 02:41:35,943 [WARNING] CSPX.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/CSPX.MI?interval=1d&period1=1734921693&period2=1797993693&events=history&includeAdjustedClose=true
+2026-12-23 02:41:36,119 [WARNING] CUSA.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/CUSA.MI?interval=1d&period1=1734921693&period2=1797993693&events=history&includeAdjustedClose=true
+2026-12-23 02:41:36,152 [WARNING] CYBE.DE: attempt 2 — 'timestamp'
+2026-12-23 02:41:36,335 [WARNING] DAPP.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DAPP.DE?interval=1d&period1=1734921694&period2=1797993694&events=history&includeAdjustedClose=true
+2026-12-23 02:41:36,646 [WARNING] DFEN.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DFEN.MI?interval=1d&period1=1734921694&period2=1797993694&events=history&includeAdjustedClose=true
+2026-12-23 02:41:37,038 [WARNING] DNA.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DNA.MI?interval=1d&period1=1734921694&period2=1797993694&events=history&includeAdjustedClose=true
+2026-12-23 02:41:37,616 [WARNING] DRIV.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DRIV.DE?interval=1d&period1=1734921695&period2=1797993695&events=history&includeAdjustedClose=true
+2026-12-23 02:41:37,847 [WARNING] DTLA.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DTLA.MI?interval=1d&period1=1734921695&period2=1797993695&events=history&includeAdjustedClose=true
+2026-12-23 02:41:39,639 [WARNING] COIN2.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/COIN2.MI?interval=1d&period1=1734921693&period2=1797993693&events=history&includeAdjustedClose=true
+2026-12-23 02:41:39,971 [WARNING] CSH2.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/CSH2.MI?interval=1d&period1=1734921693&period2=1797993693&events=history&includeAdjustedClose=true
+2026-12-23 02:41:40,000 [WARNING] CSPX.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/CSPX.MI?interval=1d&period1=1734921693&period2=1797993693&events=history&includeAdjustedClose=true
+2026-12-23 02:41:40,174 [WARNING] CUSA.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/CUSA.MI?interval=1d&period1=1734921693&period2=1797993693&events=history&includeAdjustedClose=true
+2026-12-23 02:41:40,213 [WARNING] CYBE.DE: attempt 3 — 'timestamp'
+2026-12-23 02:41:40,394 [WARNING] DAPP.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DAPP.DE?interval=1d&period1=1734921694&period2=1797993694&events=history&includeAdjustedClose=true
+2026-12-23 02:41:40,713 [WARNING] DFEN.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DFEN.MI?interval=1d&period1=1734921694&period2=1797993694&events=history&includeAdjustedClose=true
+2026-12-23 02:41:41,093 [WARNING] DNA.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DNA.MI?interval=1d&period1=1734921694&period2=1797993694&events=history&includeAdjustedClose=true
+2026-12-23 02:41:41,673 [WARNING] DRIV.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DRIV.DE?interval=1d&period1=1734921695&period2=1797993695&events=history&includeAdjustedClose=true
+2026-12-23 02:41:41,905 [WARNING] DTLA.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DTLA.MI?interval=1d&period1=1734921695&period2=1797993695&events=history&includeAdjustedClose=true
+2026-12-23 02:41:45,703 [WARNING] DTLAH.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DTLAH.MI?interval=1d&period1=1734921705&period2=1797993705&events=history&includeAdjustedClose=true
+2026-12-23 02:41:46,030 [WARNING] DX3L.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DX3L.MI?interval=1d&period1=1734921705&period2=1797993705&events=history&includeAdjustedClose=true
+2026-12-23 02:41:46,060 [WARNING] DX3S.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DX3S.MI?interval=1d&period1=1734921706&period2=1797993706&events=history&includeAdjustedClose=true
+2026-12-23 02:41:46,293 [INFO] [156/701] DXJF.MI → SELL score:17 H60:0.188 regime:LATERALE
+2026-12-23 02:41:46,324 [INFO] [157/701] EBIZ.MI → WATCH score:82 H60:0.451 regime:LATERALE
+2026-12-23 02:41:46,412 [INFO] [159/701] EBUY.MI → RANGING score:53 H60:0.342 regime:LATERALE
+2026-12-23 02:41:46,444 [INFO] [160/701] ECAR.MI → RANGING score:54 H60:0.187 regime:LATERALE
+2026-12-23 02:41:46,527 [INFO] [161/701] ECO.MI → WATCH score:82 H60:0.1 regime:SALITA
+2026-12-23 02:41:46,567 [INFO] [162/701] ECR1.MI → WATCH score:73 H60:0.1 regime:LATERALE
+2026-12-23 02:41:46,597 [INFO] [163/701] EDOC.MI → BUY1 score:87 H60:0.521 regime:LATERALE
+2026-12-23 02:41:46,680 [INFO] [164/701] EEA.MI → RANGING score:25 H60:0.306 regime:TRANSIZIONE
+2026-12-23 02:41:46,747 [INFO] [166/701] EEIA.MI → SELL score:12 H60:0.204 regime:LATERALE
+2026-12-23 02:41:46,748 [INFO] [167/701] EGOV.MI → SELL score:25 H60:0.3 regime:SALITA
+2026-12-23 02:41:46,801 [INFO] [168/701] EHYA.MI → SELL score:38 H60:0.31 regime:LATERALE
+2026-12-23 02:41:46,838 [INFO] [169/701] EIMI.MI → BUY1 score:60 H60:0.26 regime:LATERALE
+2026-12-23 02:41:46,874 [INFO] [170/701] EM13.MI → SELL score:65 H60:0.196 regime:SALITA
+2026-12-23 02:41:46,902 [INFO] [171/701] ELCR.MI → BUY1 score:61 H60:0.273 regime:TRANSIZIONE
+2026-12-23 02:41:46,926 [WARNING] EMIM.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/EMIM.MI?interval=1d&period1=1734921706&period2=1797993706&events=history&includeAdjustedClose=true
+2026-12-23 02:41:46,936 [INFO] [172/701] EMI.MI → RANGING score:48 H60:0.367 regime:SALITA
+2026-12-23 02:41:47,013 [INFO] [173/701] EMOVE.MI → BUY1 score:59 H60:0.327 regime:TRANSIZIONE
+2026-12-23 02:41:47,042 [INFO] [174/701] ENCO.MI → WATCH score:48 H60:0.503 regime:TRANSIZIONE
+2026-12-23 02:41:47,076 [INFO] [175/701] EMQQ.MI → WATCH score:57 H60:0.313 regime:LATERALE
+2026-12-23 02:41:47,090 [WARNING] ENRG.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ENRG.DE?interval=1d&period1=1734921707&period2=1797993707&events=history&includeAdjustedClose=true
+2026-12-23 02:41:47,161 [WARNING] EPRE.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/EPRE.DE?interval=1d&period1=1734921707&period2=1797993707&events=history&includeAdjustedClose=true
+2026-12-23 02:41:47,162 [INFO] [177/701] ENRG.MI → SELL score:46 H60:0.323 regime:TRANSIZIONE
+2026-12-23 02:41:47,224 [INFO] [178/701] EPRA.MI → RANGING score:66 H60:0.392 regime:LATERALE
+2026-12-23 02:41:47,260 [INFO] [179/701] EPRE.MI → RANGING score:8 H60:0.356 regime:TRANSIZIONE
+2026-12-23 02:41:47,349 [WARNING] ERNE.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ERNE.DE?interval=1d&period1=1734921707&period2=1797993707&events=history&includeAdjustedClose=true
+2026-12-23 02:41:47,402 [INFO] [180/701] EQQQ.MI → RANGING score:53 H60:0.247 regime:LATERALE
+2026-12-23 02:41:47,712 [INFO] [182/701] ERNE.MI → RANGING score:10 H60:0.1 regime:RIBASSO
+2026-12-23 02:41:47,768 [WARNING] DTLAH.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DTLAH.MI?interval=1d&period1=1734921705&period2=1797993705&events=history&includeAdjustedClose=true
+2026-12-23 02:41:47,818 [INFO] [183/701] EROX.MI → SELL score:19 H60:0.231 regime:LATERALE
+2026-12-23 02:41:47,851 [INFO] [184/701] ESGO.MI → RANGING score:20 H60:0.287 regime:LATERALE
+2026-12-23 02:41:47,933 [INFO] [186/701] ESPO.MI → RANGING score:10 H60:0.201 regime:LATERALE
+2026-12-23 02:41:47,967 [INFO] [187/701] ESPY.MI → RANGING score:60 H60:0.425 regime:LATERALE
+2026-12-23 02:41:48,030 [WARNING] ESXS.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ESXS.MI?interval=1d&period1=1734921707&period2=1797993707&events=history&includeAdjustedClose=true
+2026-12-23 02:41:48,035 [WARNING] ETHE.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ETHE.DE?interval=1d&period1=1734921707&period2=1797993707&events=history&includeAdjustedClose=true
+2026-12-23 02:41:48,036 [INFO] [188/701] EST.MI → RANGING score:8 H60:0.175 regime:TRANSIZIONE
+2026-12-23 02:41:48,085 [WARNING] DX3L.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DX3L.MI?interval=1d&period1=1734921705&period2=1797993705&events=history&includeAdjustedClose=true
+2026-12-23 02:41:48,117 [INFO] [189/701] EUC.MI → SELL score:36 H60:0.226 regime:SALITA
+2026-12-23 02:41:48,124 [WARNING] DX3S.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DX3S.MI?interval=1d&period1=1734921706&period2=1797993706&events=history&includeAdjustedClose=true
+2026-12-23 02:41:48,178 [WARNING] EUL.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/EUL.MI?interval=1d&period1=1734921708&period2=1797993708&events=history&includeAdjustedClose=true
+2026-12-23 02:41:48,981 [WARNING] EMIM.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/EMIM.MI?interval=1d&period1=1734921706&period2=1797993706&events=history&includeAdjustedClose=true
+2026-12-23 02:41:49,146 [WARNING] ENRG.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ENRG.DE?interval=1d&period1=1734921707&period2=1797993707&events=history&includeAdjustedClose=true
+2026-12-23 02:41:49,257 [WARNING] EPRE.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/EPRE.DE?interval=1d&period1=1734921707&period2=1797993707&events=history&includeAdjustedClose=true
+2026-12-23 02:41:49,401 [WARNING] ERNE.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ERNE.DE?interval=1d&period1=1734921707&period2=1797993707&events=history&includeAdjustedClose=true
+2026-12-23 02:41:50,090 [WARNING] ESXS.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ESXS.MI?interval=1d&period1=1734921707&period2=1797993707&events=history&includeAdjustedClose=true
+2026-12-23 02:41:50,092 [WARNING] ETHE.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ETHE.DE?interval=1d&period1=1734921707&period2=1797993707&events=history&includeAdjustedClose=true
+2026-12-23 02:41:50,238 [WARNING] EUL.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/EUL.MI?interval=1d&period1=1734921708&period2=1797993708&events=history&includeAdjustedClose=true
+2026-12-23 02:41:51,823 [WARNING] DTLAH.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DTLAH.MI?interval=1d&period1=1734921705&period2=1797993705&events=history&includeAdjustedClose=true
+2026-12-23 02:41:52,146 [WARNING] DX3L.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DX3L.MI?interval=1d&period1=1734921705&period2=1797993705&events=history&includeAdjustedClose=true
+2026-12-23 02:41:52,180 [WARNING] DX3S.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DX3S.MI?interval=1d&period1=1734921706&period2=1797993706&events=history&includeAdjustedClose=true
+2026-12-23 02:41:53,041 [WARNING] EMIM.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/EMIM.MI?interval=1d&period1=1734921706&period2=1797993706&events=history&includeAdjustedClose=true
+2026-12-23 02:41:53,204 [WARNING] ENRG.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ENRG.DE?interval=1d&period1=1734921707&period2=1797993707&events=history&includeAdjustedClose=true
+2026-12-23 02:41:53,309 [WARNING] EPRE.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/EPRE.DE?interval=1d&period1=1734921707&period2=1797993707&events=history&includeAdjustedClose=true
+2026-12-23 02:41:53,463 [WARNING] ERNE.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ERNE.DE?interval=1d&period1=1734921707&period2=1797993707&events=history&includeAdjustedClose=true
+2026-12-23 02:41:54,147 [WARNING] ETHE.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ETHE.DE?interval=1d&period1=1734921707&period2=1797993707&events=history&includeAdjustedClose=true
+2026-12-23 02:41:54,150 [WARNING] ESXS.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ESXS.MI?interval=1d&period1=1734921707&period2=1797993707&events=history&includeAdjustedClose=true
+2026-12-23 02:41:54,328 [WARNING] EUL.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/EUL.MI?interval=1d&period1=1734921708&period2=1797993708&events=history&includeAdjustedClose=true
+2026-12-23 02:41:57,950 [INFO] [191/701] EUNY.DE → RANGING score:55 H60:0.399 regime:LATERALE
+2026-12-23 02:41:58,009 [WARNING] EVPE.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/EVPE.DE?interval=1d&period1=1734921717&period2=1797993717&events=history&includeAdjustedClose=true
+2026-12-23 02:41:58,245 [INFO] [194/701] EXS1.DE → SELL score:13 H60:0.34 regime:LATERALE
+2026-12-23 02:41:58,279 [INFO] [195/701] EXS1.MI → SELL score:13 H60:0.35 regime:LATERALE
+2026-12-23 02:41:58,391 [INFO] [196/701] EXV1.DE → SELL score:16 H60:0.275 regime:TRANSIZIONE
+2026-12-23 02:41:58,423 [INFO] [197/701] EXV2.DE → BUY2 score:81 H60:0.232 regime:LATERALE
+2026-12-23 02:41:58,528 [INFO] [198/701] EXV3.DE → RANGING score:56 H60:0.286 regime:TRANSIZIONE
+2026-12-23 02:41:58,557 [INFO] [199/701] EXV4.DE → SELL score:21 H60:0.486 regime:RIBASSO
+2026-12-23 02:41:58,656 [INFO] [200/701] EXV5.DE → RANGING score:25 H60:0.3 regime:LATERALE
+2026-12-23 02:41:58,688 [INFO] [201/701] EXV6.DE → SELL score:16 H60:0.301 regime:TRANSIZIONE
+2026-12-23 02:41:58,832 [INFO] [202/701] EXV8.DE → SELL score:32 H60:0.467 regime:TRANSIZIONE
+2026-12-23 02:41:58,833 [INFO] [203/701] EXV7.DE → SELL score:20 H60:0.346 regime:TRANSIZIONE
+2026-12-23 02:41:58,888 [WARNING] EXVA.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/EXVA.DE?interval=1d&period1=1734921718&period2=1797993718&events=history&includeAdjustedClose=true
+2026-12-23 02:41:58,944 [INFO] [204/701] EXV9.DE → RANGING score:11 H60:0.452 regime:TRANSIZIONE
+2026-12-23 02:41:59,003 [WARNING] EXVB.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/EXVB.DE?interval=1d&period1=1734921718&period2=1797993718&events=history&includeAdjustedClose=true
+2026-12-23 02:41:59,097 [WARNING] EXVC.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/EXVC.DE?interval=1d&period1=1734921719&period2=1797993719&events=history&includeAdjustedClose=true
+2026-12-23 02:41:59,260 [WARNING] EXVD.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/EXVD.DE?interval=1d&period1=1734921719&period2=1797993719&events=history&includeAdjustedClose=true
+2026-12-23 02:41:59,437 [INFO] [208/701] EXXT.DE → RANGING score:53 H60:0.248 regime:LATERALE
+2026-12-23 02:41:59,539 [INFO] [210/701] EXXY.MI → WATCH score:50 H60:0.477 regime:TRANSIZIONE
+2026-12-23 02:41:59,552 [WARNING] FINT.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/FINT.MI?interval=1d&period1=1734921719&period2=1797993719&events=history&includeAdjustedClose=true
+2026-12-23 02:41:59,635 [INFO] [211/701] FINX.MI → RANGING score:50 H60:0.236 regime:LATERALE
+2026-12-23 02:41:59,738 [INFO] [212/701] FLXI.MI → WATCH score:66 H60:0.512 regime:SALITA
+2026-12-23 02:41:59,831 [INFO] [213/701] FMI.MI → RANGING score:34 H60:0.342 regime:LATERALE
+2026-12-23 02:41:59,920 [INFO] [214/701] FOO.MI → SELL score:30 H60:0.421 regime:TRANSIZIONE
+2026-12-23 02:42:00,053 [INFO] [215/701] FOOD.MI → RANGING score:15 H60:0.258 regime:LATERALE
+2026-12-23 02:42:00,066 [WARNING] EVPE.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/EVPE.DE?interval=1d&period1=1734921717&period2=1797993717&events=history&includeAdjustedClose=true
+2026-12-23 02:42:00,148 [INFO] [216/701] FTGM.DE → SELL score:39 H60:0.275 regime:LATERALE
+2026-12-23 02:42:00,207 [WARNING] GAME.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/GAME.DE?interval=1d&period1=1734921720&period2=1797993720&events=history&includeAdjustedClose=true
+2026-12-23 02:42:00,241 [INFO] [219/701] GAGG.MI → BUY2 score:77 H60:0.133 regime:SALITA
+2026-12-23 02:42:00,275 [INFO] [220/701] FUSU.MI → SELL score:47 H60:0.342 regime:RIBASSO
+2026-12-23 02:42:00,379 [INFO] [222/701] GCLE.MI → WATCH score:79 H60:0.273 regime:TRANSIZIONE
+2026-12-23 02:42:00,417 [INFO] [223/701] GAS.MI → WATCH score:71 H60:0.541 regime:LATERALE
+2026-12-23 02:42:00,448 [INFO] [224/701] GDX.MI → SELL score:21 H60:0.267 regime:LATERALE
+2026-12-23 02:42:00,517 [INFO] [225/701] GDXJ.MI → SELL score:16 H60:0.328 regime:LATERALE
+2026-12-23 02:42:00,552 [INFO] [226/701] GLUX.MI → SELL score:33 H60:0.35 regime:TRANSIZIONE
+2026-12-23 02:42:00,583 [INFO] [227/701] GLUG.MI → SELL score:19 H60:0.162 regime:LATERALE
+2026-12-23 02:42:00,588 [WARNING] GNOM.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/GNOM.DE?interval=1d&period1=1734921720&period2=1797993720&events=history&includeAdjustedClose=true
+2026-12-23 02:42:00,670 [INFO] [228/701] GOAI.MI → RANGING score:52 H60:0.326 regime:LATERALE
+2026-12-23 02:42:00,730 [WARNING] GOG2.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/GOG2.MI?interval=1d&period1=1734921720&period2=1797993720&events=history&includeAdjustedClose=true
+2026-12-23 02:42:00,730 [INFO] [229/701] GNOM.MI → RANGING score:56 H60:0.376 regime:LATERALE
+2026-12-23 02:42:00,823 [INFO] [230/701] GOVA.MI → SELL score:24 H60:0.249 regime:SALITA
+2026-12-23 02:42:00,940 [INFO] [231/701] GRC.MI → SELL score:31 H60:0.1 regime:TRANSIZIONE
+2026-12-23 02:42:00,946 [WARNING] EXVA.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/EXVA.DE?interval=1d&period1=1734921718&period2=1797993718&events=history&includeAdjustedClose=true
+2026-12-23 02:42:01,044 [INFO] [232/701] GSCE.MI → BUY1 score:70 H60:0.454 regime:TRANSIZIONE
+2026-12-23 02:42:01,059 [WARNING] EXVB.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/EXVB.DE?interval=1d&period1=1734921718&period2=1797993718&events=history&includeAdjustedClose=true
+2026-12-23 02:42:01,140 [INFO] [233/701] GSM.MI → SELL score:24 H60:0.257 regime:LATERALE
+2026-12-23 02:42:01,154 [WARNING] EXVC.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/EXVC.DE?interval=1d&period1=1734921719&period2=1797993719&events=history&includeAdjustedClose=true
+2026-12-23 02:42:01,203 [WARNING] HACK.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HACK.DE?interval=1d&period1=1734921721&period2=1797993721&events=history&includeAdjustedClose=true
+2026-12-23 02:42:01,323 [WARNING] EXVD.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/EXVD.DE?interval=1d&period1=1734921719&period2=1797993719&events=history&includeAdjustedClose=true
+2026-12-23 02:42:01,608 [WARNING] FINT.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/FINT.MI?interval=1d&period1=1734921719&period2=1797993719&events=history&includeAdjustedClose=true
+2026-12-23 02:42:02,260 [WARNING] GAME.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/GAME.DE?interval=1d&period1=1734921720&period2=1797993720&events=history&includeAdjustedClose=true
+2026-12-23 02:42:02,648 [WARNING] GNOM.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/GNOM.DE?interval=1d&period1=1734921720&period2=1797993720&events=history&includeAdjustedClose=true
+2026-12-23 02:42:02,788 [WARNING] GOG2.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/GOG2.MI?interval=1d&period1=1734921720&period2=1797993720&events=history&includeAdjustedClose=true
+2026-12-23 02:42:03,258 [WARNING] HACK.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HACK.DE?interval=1d&period1=1734921721&period2=1797993721&events=history&includeAdjustedClose=true
+2026-12-23 02:42:04,125 [WARNING] EVPE.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/EVPE.DE?interval=1d&period1=1734921717&period2=1797993717&events=history&includeAdjustedClose=true
+2026-12-23 02:42:05,007 [WARNING] EXVA.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/EXVA.DE?interval=1d&period1=1734921718&period2=1797993718&events=history&includeAdjustedClose=true
+2026-12-23 02:42:05,125 [WARNING] EXVB.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/EXVB.DE?interval=1d&period1=1734921718&period2=1797993718&events=history&includeAdjustedClose=true
+2026-12-23 02:42:05,210 [WARNING] EXVC.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/EXVC.DE?interval=1d&period1=1734921719&period2=1797993719&events=history&includeAdjustedClose=true
+2026-12-23 02:42:05,379 [WARNING] EXVD.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/EXVD.DE?interval=1d&period1=1734921719&period2=1797993719&events=history&includeAdjustedClose=true
+2026-12-23 02:42:05,670 [WARNING] FINT.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/FINT.MI?interval=1d&period1=1734921719&period2=1797993719&events=history&includeAdjustedClose=true
+2026-12-23 02:42:06,315 [WARNING] GAME.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/GAME.DE?interval=1d&period1=1734921720&period2=1797993720&events=history&includeAdjustedClose=true
+2026-12-23 02:42:06,711 [WARNING] GNOM.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/GNOM.DE?interval=1d&period1=1734921720&period2=1797993720&events=history&includeAdjustedClose=true
+2026-12-23 02:42:06,844 [WARNING] GOG2.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/GOG2.MI?interval=1d&period1=1734921720&period2=1797993720&events=history&includeAdjustedClose=true
+2026-12-23 02:42:07,313 [WARNING] HACK.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HACK.DE?interval=1d&period1=1734921721&period2=1797993721&events=history&includeAdjustedClose=true
+2026-12-23 02:42:10,229 [INFO] [235/701] HDRO.MI → SELL score:48 H60:0.355 regime:LATERALE
+2026-12-23 02:42:10,290 [WARNING] HEAL.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HEAL.DE?interval=1d&period1=1734921730&period2=1797993730&events=history&includeAdjustedClose=true
+2026-12-23 02:42:11,112 [INFO] [237/701] HEAL.MI → RANGING score:57 H60:0.335 regime:TRANSIZIONE
+2026-12-23 02:42:11,215 [INFO] [240/701] HERU.MI → RANGING score:11 H60:0.269 regime:RIBASSO
+2026-12-23 02:42:11,250 [INFO] [241/701] HEI.DE → SELL score:21 H60:0.51 regime:RIBASSO
+2026-12-23 02:42:11,296 [WARNING] HGEN.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HGEN.DE?interval=1d&period1=1734921731&period2=1797993731&events=history&includeAdjustedClose=true
+2026-12-23 02:42:11,360 [INFO] [242/701] HTWO.MI → SELL score:44 H60:0.323 regime:LATERALE
+2026-12-23 02:42:11,394 [INFO] [244/701] HLT.MI → SELL score:21 H60:0.487 regime:RIBASSO
+2026-12-23 02:42:11,447 [WARNING] HYGN.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HYGN.DE?interval=1d&period1=1734921731&period2=1797993731&events=history&includeAdjustedClose=true
+2026-12-23 02:42:11,484 [INFO] [245/701] HYGN.MI → BUY1 score:70 H60:0.356 regime:TRANSIZIONE
+2026-12-23 02:42:11,551 [INFO] [246/701] HYLD.MI → RANGING score:59 H60:0.195 regime:SALITA
+2026-12-23 02:42:11,588 [INFO] [247/701] IAPD.MI → SELL score:15 H60:0.218 regime:TRANSIZIONE
+2026-12-23 02:42:11,667 [INFO] [248/701] IB26.MI → SELL score:51 H60:0.1 regime:LATERALE
+2026-12-23 02:42:11,704 [INFO] [250/701] IB27.MI → RANGING score:81 H60:0.1 regime:LATERALE
+2026-12-23 02:42:11,752 [WARNING] IB29.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IB29.MI?interval=1d&period1=1734921731&period2=1797993731&events=history&includeAdjustedClose=true
+2026-12-23 02:42:11,753 [WARNING] IB30.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IB30.MI?interval=1d&period1=1734921731&period2=1797993731&events=history&includeAdjustedClose=true
+2026-12-23 02:42:11,794 [INFO] [251/701] IB28.MI → RANGING score:50 H60:0.108 regime:RIBASSO
+2026-12-23 02:42:11,894 [INFO] [252/701] IBCI.MI → RANGING score:40 H60:0.358 regime:SALITA
+2026-12-23 02:42:11,949 [WARNING] IBG6.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IBG6.MI?interval=1d&period1=1734921731&period2=1797993731&events=history&includeAdjustedClose=true
+2026-12-23 02:42:12,349 [WARNING] HEAL.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HEAL.DE?interval=1d&period1=1734921730&period2=1797993730&events=history&includeAdjustedClose=true
+2026-12-23 02:42:12,377 [WARNING] IBG7.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IBG7.MI?interval=1d&period1=1734921732&period2=1797993732&events=history&includeAdjustedClose=true
+2026-12-23 02:42:12,777 [WARNING] IBG8.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IBG8.MI?interval=1d&period1=1734921732&period2=1797993732&events=history&includeAdjustedClose=true
+2026-12-23 02:42:12,988 [INFO] [256/701] IBTM.MI → BUY3 score:98 H60:0.1 regime:TRANSIZIONE
+2026-12-23 02:42:13,046 [WARNING] IBTMH.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IBTMH.MI?interval=1d&period1=1734921732&period2=1797993732&events=history&includeAdjustedClose=true
+2026-12-23 02:42:13,364 [WARNING] HGEN.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HGEN.DE?interval=1d&period1=1734921731&period2=1797993731&events=history&includeAdjustedClose=true
+2026-12-23 02:42:13,420 [INFO] [258/701] IBTS.MI → BUY2 score:74 H60:0.285 regime:SALITA
+2026-12-23 02:42:13,476 [WARNING] IBTSH.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IBTSH.MI?interval=1d&period1=1734921733&period2=1797993733&events=history&includeAdjustedClose=true
+2026-12-23 02:42:13,503 [WARNING] HYGN.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HYGN.DE?interval=1d&period1=1734921731&period2=1797993731&events=history&includeAdjustedClose=true
+2026-12-23 02:42:13,807 [WARNING] IB29.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IB29.MI?interval=1d&period1=1734921731&period2=1797993731&events=history&includeAdjustedClose=true
+2026-12-23 02:42:13,819 [WARNING] IB30.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IB30.MI?interval=1d&period1=1734921731&period2=1797993731&events=history&includeAdjustedClose=true
+2026-12-23 02:42:14,008 [WARNING] IBG6.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IBG6.MI?interval=1d&period1=1734921731&period2=1797993731&events=history&includeAdjustedClose=true
+2026-12-23 02:42:14,435 [WARNING] IBG7.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IBG7.MI?interval=1d&period1=1734921732&period2=1797993732&events=history&includeAdjustedClose=true
+2026-12-23 02:42:14,831 [WARNING] IBG8.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IBG8.MI?interval=1d&period1=1734921732&period2=1797993732&events=history&includeAdjustedClose=true
+2026-12-23 02:42:15,102 [WARNING] IBTMH.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IBTMH.MI?interval=1d&period1=1734921732&period2=1797993732&events=history&includeAdjustedClose=true
+2026-12-23 02:42:15,531 [WARNING] IBTSH.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IBTSH.MI?interval=1d&period1=1734921733&period2=1797993733&events=history&includeAdjustedClose=true
+2026-12-23 02:42:16,403 [WARNING] HEAL.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HEAL.DE?interval=1d&period1=1734921730&period2=1797993730&events=history&includeAdjustedClose=true
+2026-12-23 02:42:17,420 [WARNING] HGEN.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HGEN.DE?interval=1d&period1=1734921731&period2=1797993731&events=history&includeAdjustedClose=true
+2026-12-23 02:42:17,557 [WARNING] HYGN.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HYGN.DE?interval=1d&period1=1734921731&period2=1797993731&events=history&includeAdjustedClose=true
+2026-12-23 02:42:17,866 [WARNING] IB29.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IB29.MI?interval=1d&period1=1734921731&period2=1797993731&events=history&includeAdjustedClose=true
+2026-12-23 02:42:17,872 [WARNING] IB30.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IB30.MI?interval=1d&period1=1734921731&period2=1797993731&events=history&includeAdjustedClose=true
+2026-12-23 02:42:18,074 [WARNING] IBG6.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IBG6.MI?interval=1d&period1=1734921731&period2=1797993731&events=history&includeAdjustedClose=true
+2026-12-23 02:42:18,492 [WARNING] IBG7.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IBG7.MI?interval=1d&period1=1734921732&period2=1797993732&events=history&includeAdjustedClose=true
+2026-12-23 02:42:18,885 [WARNING] IBG8.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IBG8.MI?interval=1d&period1=1734921732&period2=1797993732&events=history&includeAdjustedClose=true
+2026-12-23 02:42:19,156 [WARNING] IBTMH.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IBTMH.MI?interval=1d&period1=1734921732&period2=1797993732&events=history&includeAdjustedClose=true
+2026-12-23 02:42:19,590 [WARNING] IBTSH.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IBTSH.MI?interval=1d&period1=1734921733&period2=1797993733&events=history&includeAdjustedClose=true
+2026-12-23 02:42:22,577 [INFO] [260/701] IBZL.MI → SELL score:6 H60:0.492 regime:TRANSIZIONE
+2026-12-23 02:42:22,665 [INFO] [261/701] ICBR.MI → BUY1 score:72 H60:0.451 regime:SALITA
+2026-12-23 02:42:22,718 [WARNING] IDTL.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IDTL.MI?interval=1d&period1=1734921742&period2=1797993742&events=history&includeAdjustedClose=true
+2026-12-23 02:42:23,516 [INFO] [263/701] IEAA.MI → SELL score:44 H60:0.244 regime:SALITA
+2026-12-23 02:42:23,628 [INFO] [265/701] IEAC.MI → RANGING score:28 H60:0.246 regime:SALITA
+2026-12-23 02:42:23,659 [INFO] [266/701] IEGS.MI → SELL score:32 H60:0.298 regime:SALITA
+2026-12-23 02:42:23,730 [WARNING] IEMA.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IEMA.MI?interval=1d&period1=1734921743&period2=1797993743&events=history&includeAdjustedClose=true
+2026-12-23 02:42:23,783 [INFO] [267/701] IEMB.MI → BUY3 score:92 H60:0.219 regime:SALITA
+2026-12-23 02:42:23,897 [INFO] [270/701] IEMO.MI → SELL score:18 H60:0.168 regime:TRANSIZIONE
+2026-12-23 02:42:23,949 [WARNING] IGLA.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IGLA.MI?interval=1d&period1=1734921743&period2=1797993743&events=history&includeAdjustedClose=true
+2026-12-23 02:42:23,963 [WARNING] IGEN.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IGEN.MI?interval=1d&period1=1734921743&period2=1797993743&events=history&includeAdjustedClose=true
+2026-12-23 02:42:24,033 [INFO] [271/701] IFX.DE → BUY2 score:75 H60:0.236 regime:LATERALE
+2026-12-23 02:42:24,088 [WARNING] IGLN.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IGLN.MI?interval=1d&period1=1734921744&period2=1797993744&events=history&includeAdjustedClose=true
+2026-12-23 02:42:24,234 [INFO] [273/701] IHYG.MI → RANGING score:39 H60:0.239 regime:LATERALE
+2026-12-23 02:42:24,335 [INFO] [274/701] IHYU.MI → BUY3 score:92 H60:0.1 regime:TRANSIZIONE
+2026-12-23 02:42:24,424 [WARNING] IHYUH.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IHYUH.MI?interval=1d&period1=1734921744&period2=1797993744&events=history&includeAdjustedClose=true
+2026-12-23 02:42:24,561 [WARNING] IITL.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IITL.MI?interval=1d&period1=1734921744&period2=1797993744&events=history&includeAdjustedClose=true
+2026-12-23 02:42:24,773 [WARNING] IDTL.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IDTL.MI?interval=1d&period1=1734921742&period2=1797993742&events=history&includeAdjustedClose=true
+2026-12-23 02:42:24,940 [WARNING] IJPA.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IJPA.MI?interval=1d&period1=1734921744&period2=1797993744&events=history&includeAdjustedClose=true
+2026-12-23 02:42:25,273 [INFO] [278/701] IMEU.MI → SELL score:19 H60:0.263 regime:LATERALE
+2026-12-23 02:42:25,382 [INFO] [279/701] IMIB.MI → RANGING score:36 H60:0.313 regime:LATERALE
+2026-12-23 02:42:25,497 [INFO] [280/701] INAA.MI → WATCH score:53 H60:0.196 regime:LATERALE
+2026-12-23 02:42:25,589 [INFO] [281/701] INDG.MI → SELL score:25 H60:0.261 regime:LATERALE
+2026-12-23 02:42:25,672 [INFO] [283/701] INF1A.MI → RANGING score:58 H60:0.422 regime:SALITA
+2026-12-23 02:42:25,702 [INFO] [284/701] INDI.MI → WATCH score:67 H60:0.52 regime:SALITA
+2026-12-23 02:42:25,783 [WARNING] IEMA.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IEMA.MI?interval=1d&period1=1734921743&period2=1797993743&events=history&includeAdjustedClose=true
+2026-12-23 02:42:25,818 [INFO] [285/701] INFR.MI → SELL score:20 H60:0.391 regime:TRANSIZIONE
+2026-12-23 02:42:25,849 [INFO] [286/701] INQQ.MI → WATCH score:66 H60:0.548 regime:SALITA
+2026-12-23 02:42:25,937 [INFO] [287/701] INS.MI → RANGING score:9 H60:0.289 regime:LATERALE
+2026-12-23 02:42:25,971 [INFO] [288/701] INRG.MI → BUY1 score:64 H60:0.3 regime:LATERALE
+2026-12-23 02:42:26,023 [WARNING] IQDV.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IQDV.MI?interval=1d&period1=1734921745&period2=1797993745&events=history&includeAdjustedClose=true
+2026-12-23 02:42:26,026 [WARNING] IGEN.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IGEN.MI?interval=1d&period1=1734921743&period2=1797993743&events=history&includeAdjustedClose=true
+2026-12-23 02:42:26,072 [WARNING] IGLA.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IGLA.MI?interval=1d&period1=1734921743&period2=1797993743&events=history&includeAdjustedClose=true
+2026-12-23 02:42:26,091 [INFO] [289/701] IQQ9.DE → RANGING score:39 H60:0.245 regime:LATERALE
+2026-12-23 02:42:26,146 [WARNING] IGLN.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IGLN.MI?interval=1d&period1=1734921744&period2=1797993744&events=history&includeAdjustedClose=true
+2026-12-23 02:42:26,205 [INFO] [290/701] IQQF.DE → WATCH score:38 H60:0.243 regime:LATERALE
+2026-12-23 02:42:26,258 [WARNING] IQQH.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IQQH.MI?interval=1d&period1=1734921746&period2=1797993746&events=history&includeAdjustedClose=true
+2026-12-23 02:42:26,509 [WARNING] IHYUH.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IHYUH.MI?interval=1d&period1=1734921744&period2=1797993744&events=history&includeAdjustedClose=true
+2026-12-23 02:42:26,633 [WARNING] IITL.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IITL.MI?interval=1d&period1=1734921744&period2=1797993744&events=history&includeAdjustedClose=true
+2026-12-23 02:42:26,997 [WARNING] IJPA.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IJPA.MI?interval=1d&period1=1734921744&period2=1797993744&events=history&includeAdjustedClose=true
+2026-12-23 02:42:28,080 [WARNING] IQDV.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IQDV.MI?interval=1d&period1=1734921745&period2=1797993745&events=history&includeAdjustedClose=true
+2026-12-23 02:42:28,312 [WARNING] IQQH.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IQQH.MI?interval=1d&period1=1734921746&period2=1797993746&events=history&includeAdjustedClose=true
+2026-12-23 02:42:28,827 [WARNING] IDTL.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IDTL.MI?interval=1d&period1=1734921742&period2=1797993742&events=history&includeAdjustedClose=true
+2026-12-23 02:42:29,834 [WARNING] IEMA.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IEMA.MI?interval=1d&period1=1734921743&period2=1797993743&events=history&includeAdjustedClose=true
+2026-12-23 02:42:30,089 [WARNING] IGEN.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IGEN.MI?interval=1d&period1=1734921743&period2=1797993743&events=history&includeAdjustedClose=true
+2026-12-23 02:42:30,127 [WARNING] IGLA.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IGLA.MI?interval=1d&period1=1734921743&period2=1797993743&events=history&includeAdjustedClose=true
+2026-12-23 02:42:30,201 [WARNING] IGLN.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IGLN.MI?interval=1d&period1=1734921744&period2=1797993744&events=history&includeAdjustedClose=true
+2026-12-23 02:42:30,565 [WARNING] IHYUH.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IHYUH.MI?interval=1d&period1=1734921744&period2=1797993744&events=history&includeAdjustedClose=true
+2026-12-23 02:42:30,688 [WARNING] IITL.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IITL.MI?interval=1d&period1=1734921744&period2=1797993744&events=history&includeAdjustedClose=true
+2026-12-23 02:42:31,055 [WARNING] IJPA.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IJPA.MI?interval=1d&period1=1734921744&period2=1797993744&events=history&includeAdjustedClose=true
+2026-12-23 02:42:32,133 [WARNING] IQDV.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IQDV.MI?interval=1d&period1=1734921745&period2=1797993745&events=history&includeAdjustedClose=true
+2026-12-23 02:42:32,392 [WARNING] IQQH.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IQQH.MI?interval=1d&period1=1734921746&period2=1797993746&events=history&includeAdjustedClose=true
+2026-12-23 02:42:34,890 [WARNING] IQQP.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IQQP.MI?interval=1d&period1=1734921754&period2=1797993754&events=history&includeAdjustedClose=true
+2026-12-23 02:42:35,892 [WARNING] IQQW.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IQQW.MI?interval=1d&period1=1734921755&period2=1797993755&events=history&includeAdjustedClose=true
+2026-12-23 02:42:36,143 [WARNING] IRBO.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IRBO.DE?interval=1d&period1=1734921756&period2=1797993756&events=history&includeAdjustedClose=true
+2026-12-23 02:42:36,268 [INFO] [296/701] IS04.DE → RANGING score:52 H60:0.327 regime:RIBASSO
+2026-12-23 02:42:36,309 [INFO] [297/701] IS3C.DE → RANGING score:15 H60:0.375 regime:LATERALE
+2026-12-23 02:42:36,360 [INFO] [298/701] IS3N.DE → BUY1 score:59 H60:0.259 regime:LATERALE
+2026-12-23 02:42:36,363 [WARNING] IS3O.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IS3O.DE?interval=1d&period1=1734921756&period2=1797993756&events=history&includeAdjustedClose=true
+2026-12-23 02:42:36,445 [WARNING] IS3P.DE: attempt 1 — 'timestamp'
+2026-12-23 02:42:36,657 [INFO] [300/701] IS3U.DE → SELL score:17 H60:0.315 regime:LATERALE
+2026-12-23 02:42:36,767 [INFO] [302/701] ISAC.MI → SELL score:39 H60:0.174 regime:LATERALE
+2026-12-23 02:42:36,798 [INFO] [303/701] ISAG.MI → SELL score:18 H60:0.103 regime:LATERALE
+2026-12-23 02:42:36,849 [WARNING] ISP5.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ISP5.MI?interval=1d&period1=1734921756&period2=1797993756&events=history&includeAdjustedClose=true
+2026-12-23 02:42:36,909 [INFO] [304/701] ISPA.DE → SELL score:15 H60:0.31 regime:TRANSIZIONE
+2026-12-23 02:42:36,965 [WARNING] IQQP.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IQQP.MI?interval=1d&period1=1734921754&period2=1797993754&events=history&includeAdjustedClose=true
+2026-12-23 02:42:37,007 [INFO] [305/701] ISPY.MI → BUY1 score:72 H60:0.462 regime:SALITA
+2026-12-23 02:42:37,075 [WARNING] ISUN.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ISUN.MI?interval=1d&period1=1734921757&period2=1797993757&events=history&includeAdjustedClose=true
+2026-12-23 02:42:37,246 [INFO] [308/701] ITPS.MI → BUY3 score:81 H60:0.293 regime:SALITA
+2026-12-23 02:42:37,301 [WARNING] ITPSH.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ITPSH.MI?interval=1d&period1=1734921757&period2=1797993757&events=history&includeAdjustedClose=true
+2026-12-23 02:42:37,979 [WARNING] IQQW.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IQQW.MI?interval=1d&period1=1734921755&period2=1797993755&events=history&includeAdjustedClose=true
+2026-12-23 02:42:38,202 [WARNING] IRBO.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IRBO.DE?interval=1d&period1=1734921756&period2=1797993756&events=history&includeAdjustedClose=true
+2026-12-23 02:42:38,296 [INFO] [310/701] IU0E.MI → BUY3 score:84 H60:0.163 regime:LATERALE
+2026-12-23 02:42:38,382 [WARNING] IUCD.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUCD.MI?interval=1d&period1=1734921758&period2=1797993758&events=history&includeAdjustedClose=true
+2026-12-23 02:42:38,429 [WARNING] IS3O.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IS3O.DE?interval=1d&period1=1734921756&period2=1797993756&events=history&includeAdjustedClose=true
+2026-12-23 02:42:38,450 [WARNING] IUCM.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUCM.MI?interval=1d&period1=1734921758&period2=1797993758&events=history&includeAdjustedClose=true
+2026-12-23 02:42:38,533 [WARNING] IS3P.DE: attempt 2 — 'timestamp'
+2026-12-23 02:42:38,916 [WARNING] ISP5.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ISP5.MI?interval=1d&period1=1734921756&period2=1797993756&events=history&includeAdjustedClose=true
+2026-12-23 02:42:39,165 [WARNING] ISUN.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ISUN.MI?interval=1d&period1=1734921757&period2=1797993757&events=history&includeAdjustedClose=true
+2026-12-23 02:42:39,356 [WARNING] ITPSH.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ITPSH.MI?interval=1d&period1=1734921757&period2=1797993757&events=history&includeAdjustedClose=true
+2026-12-23 02:42:40,446 [WARNING] IUCD.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUCD.MI?interval=1d&period1=1734921758&period2=1797993758&events=history&includeAdjustedClose=true
+2026-12-23 02:42:40,536 [WARNING] IUCM.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUCM.MI?interval=1d&period1=1734921758&period2=1797993758&events=history&includeAdjustedClose=true
+2026-12-23 02:42:41,024 [WARNING] IQQP.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IQQP.MI?interval=1d&period1=1734921754&period2=1797993754&events=history&includeAdjustedClose=true
+2026-12-23 02:42:42,038 [WARNING] IQQW.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IQQW.MI?interval=1d&period1=1734921755&period2=1797993755&events=history&includeAdjustedClose=true
+2026-12-23 02:42:42,253 [WARNING] IRBO.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IRBO.DE?interval=1d&period1=1734921756&period2=1797993756&events=history&includeAdjustedClose=true
+2026-12-23 02:42:42,485 [WARNING] IS3O.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IS3O.DE?interval=1d&period1=1734921756&period2=1797993756&events=history&includeAdjustedClose=true
+2026-12-23 02:42:42,623 [WARNING] IS3P.DE: attempt 3 — 'timestamp'
+2026-12-23 02:42:42,974 [WARNING] ISP5.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ISP5.MI?interval=1d&period1=1734921756&period2=1797993756&events=history&includeAdjustedClose=true
+2026-12-23 02:42:43,252 [WARNING] ISUN.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ISUN.MI?interval=1d&period1=1734921757&period2=1797993757&events=history&includeAdjustedClose=true
+2026-12-23 02:42:43,412 [WARNING] ITPSH.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ITPSH.MI?interval=1d&period1=1734921757&period2=1797993757&events=history&includeAdjustedClose=true
+2026-12-23 02:42:44,500 [WARNING] IUCD.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUCD.MI?interval=1d&period1=1734921758&period2=1797993758&events=history&includeAdjustedClose=true
+2026-12-23 02:42:44,592 [WARNING] IUCM.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUCM.MI?interval=1d&period1=1734921758&period2=1797993758&events=history&includeAdjustedClose=true
+2026-12-23 02:42:47,077 [WARNING] IUCS.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUCS.MI?interval=1d&period1=1734921767&period2=1797993767&events=history&includeAdjustedClose=true
+2026-12-23 02:42:48,098 [WARNING] IUES.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUES.MI?interval=1d&period1=1734921768&period2=1797993768&events=history&includeAdjustedClose=true
+2026-12-23 02:42:48,308 [WARNING] IUFS.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUFS.MI?interval=1d&period1=1734921768&period2=1797993768&events=history&includeAdjustedClose=true
+2026-12-23 02:42:48,539 [WARNING] IUHC.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUHC.MI?interval=1d&period1=1734921768&period2=1797993768&events=history&includeAdjustedClose=true
+2026-12-23 02:42:48,676 [WARNING] IUIS.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUIS.MI?interval=1d&period1=1734921768&period2=1797993768&events=history&includeAdjustedClose=true
+2026-12-23 02:42:49,058 [WARNING] IUIT.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUIT.MI?interval=1d&period1=1734921768&period2=1797993768&events=history&includeAdjustedClose=true
+2026-12-23 02:42:49,130 [WARNING] IUCS.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUCS.MI?interval=1d&period1=1734921767&period2=1797993767&events=history&includeAdjustedClose=true
+2026-12-23 02:42:49,306 [WARNING] IUMS.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUMS.MI?interval=1d&period1=1734921769&period2=1797993769&events=history&includeAdjustedClose=true
+2026-12-23 02:42:49,473 [WARNING] IURE.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IURE.MI?interval=1d&period1=1734921769&period2=1797993769&events=history&includeAdjustedClose=true
+2026-12-23 02:42:50,157 [WARNING] IUES.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUES.MI?interval=1d&period1=1734921768&period2=1797993768&events=history&includeAdjustedClose=true
+2026-12-23 02:42:50,396 [WARNING] IUFS.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUFS.MI?interval=1d&period1=1734921768&period2=1797993768&events=history&includeAdjustedClose=true
+2026-12-23 02:42:50,600 [WARNING] IUHC.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUHC.MI?interval=1d&period1=1734921768&period2=1797993768&events=history&includeAdjustedClose=true
+2026-12-23 02:42:50,609 [INFO] [322/701] IUS3.DE → SELL score:19 H60:0.206 regime:LATERALE
+2026-12-23 02:42:50,732 [INFO] [323/701] IUSE.MI → SELL score:41 H60:0.213 regime:RIBASSO
+2026-12-23 02:42:50,733 [INFO] [324/701] IUSQ.DE → SELL score:36 H60:0.176 regime:LATERALE
+2026-12-23 02:42:50,782 [WARNING] IUIS.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUIS.MI?interval=1d&period1=1734921768&period2=1797993768&events=history&includeAdjustedClose=true
+2026-12-23 02:42:50,786 [WARNING] IUUS.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUUS.MI?interval=1d&period1=1734921770&period2=1797993770&events=history&includeAdjustedClose=true
+2026-12-23 02:42:50,826 [INFO] [325/701] IUSS.DE → SELL score:25 H60:0.459 regime:LATERALE
+2026-12-23 02:42:50,961 [INFO] [326/701] IVAI.MI → RANGING score:52 H60:0.216 regime:LATERALE
+2026-12-23 02:42:51,059 [INFO] [327/701] IVDF.DE → SELL score:34 H60:0.286 regime:LATERALE
+2026-12-23 02:42:51,112 [WARNING] IWDA.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IWDA.MI?interval=1d&period1=1734921771&period2=1797993771&events=history&includeAdjustedClose=true
+2026-12-23 02:42:51,119 [WARNING] IUIT.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUIT.MI?interval=1d&period1=1734921768&period2=1797993768&events=history&includeAdjustedClose=true
+2026-12-23 02:42:51,363 [WARNING] IUMS.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUMS.MI?interval=1d&period1=1734921769&period2=1797993769&events=history&includeAdjustedClose=true
+2026-12-23 02:42:51,526 [WARNING] IURE.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IURE.MI?interval=1d&period1=1734921769&period2=1797993769&events=history&includeAdjustedClose=true
+2026-12-23 02:42:52,843 [WARNING] IUUS.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUUS.MI?interval=1d&period1=1734921770&period2=1797993770&events=history&includeAdjustedClose=true
+2026-12-23 02:42:53,170 [WARNING] IWDA.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IWDA.MI?interval=1d&period1=1734921771&period2=1797993771&events=history&includeAdjustedClose=true
+2026-12-23 02:42:53,189 [WARNING] IUCS.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUCS.MI?interval=1d&period1=1734921767&period2=1797993767&events=history&includeAdjustedClose=true
+2026-12-23 02:42:54,212 [WARNING] IUES.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUES.MI?interval=1d&period1=1734921768&period2=1797993768&events=history&includeAdjustedClose=true
+2026-12-23 02:42:54,489 [WARNING] IUFS.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUFS.MI?interval=1d&period1=1734921768&period2=1797993768&events=history&includeAdjustedClose=true
+2026-12-23 02:42:54,654 [WARNING] IUHC.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUHC.MI?interval=1d&period1=1734921768&period2=1797993768&events=history&includeAdjustedClose=true
+2026-12-23 02:42:54,851 [WARNING] IUIS.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUIS.MI?interval=1d&period1=1734921768&period2=1797993768&events=history&includeAdjustedClose=true
+2026-12-23 02:42:55,176 [WARNING] IUIT.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUIT.MI?interval=1d&period1=1734921768&period2=1797993768&events=history&includeAdjustedClose=true
+2026-12-23 02:42:55,423 [WARNING] IUMS.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUMS.MI?interval=1d&period1=1734921769&period2=1797993769&events=history&includeAdjustedClose=true
+2026-12-23 02:42:55,612 [WARNING] IURE.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IURE.MI?interval=1d&period1=1734921769&period2=1797993769&events=history&includeAdjustedClose=true
+2026-12-23 02:42:56,903 [WARNING] IUUS.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IUUS.MI?interval=1d&period1=1734921770&period2=1797993770&events=history&includeAdjustedClose=true
+2026-12-23 02:42:57,259 [WARNING] IWDA.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/IWDA.MI?interval=1d&period1=1734921771&period2=1797993771&events=history&includeAdjustedClose=true
+2026-12-23 02:42:59,299 [INFO] [329/701] IWDE.MI → SELL score:42 H60:0.201 regime:RIBASSO
+2026-12-23 02:42:59,402 [INFO] [330/701] IWMO.MI → RANGING score:44 H60:0.311 regime:LATERALE
+2026-12-23 02:42:59,505 [INFO] [331/701] IWQU.MI → SELL score:44 H60:0.184 regime:LATERALE
+2026-12-23 02:42:59,596 [INFO] [332/701] IWVL.MI → RANGING score:42 H60:0.288 regime:LATERALE
+2026-12-23 02:42:59,684 [INFO] [333/701] JEDI.MI → RANGING score:50 H60:0.275 regime:LATERALE
+2026-12-23 02:42:59,775 [INFO] [334/701] JU13.MI → BUY2 score:74 H60:0.417 regime:SALITA
+2026-12-23 02:42:59,850 [WARNING] KARS.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/KARS.MI?interval=1d&period1=1734921779&period2=1797993779&events=history&includeAdjustedClose=true
+2026-12-23 02:43:00,267 [WARNING] KOIN.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/KOIN.MI?interval=1d&period1=1734921780&period2=1797993780&events=history&includeAdjustedClose=true
+2026-12-23 02:43:00,627 [INFO] [337/701] KOR.MI → SELL score:38 H60:0.334 regime:LATERALE
+2026-12-23 02:43:00,704 [INFO] [339/701] KRBN.MI → RANGING score:17 H60:0.437 regime:RIBASSO
+2026-12-23 02:43:00,762 [INFO] [340/701] KWBE.MI → BUY2 score:70 H60:0.317 regime:LATERALE
+2026-12-23 02:43:00,803 [INFO] [341/701] LABL.MI → WATCH score:51 H60:0.128 regime:LATERALE
+2026-12-23 02:43:00,854 [INFO] [343/701] LAFRI.MI → SELL score:14 H60:0.26 regime:LATERALE
+2026-12-23 02:43:00,894 [INFO] [344/701] LCCN.MI → BUY1 score:66 H60:0.287 regime:LATERALE
+2026-12-23 02:43:00,962 [INFO] [345/701] LCUJ.DE → BUY1 score:90 H60:0.1 regime:TRANSIZIONE
+2026-12-23 02:43:00,994 [INFO] [346/701] LDO.MI → BUY1 score:70 H60:0.383 regime:SALITA
+2026-12-23 02:43:01,035 [INFO] [347/701] LEAD.MI → BUY1 score:84 H60:0.335 regime:TRANSIZIONE
+2026-12-23 02:43:01,066 [INFO] [348/701] LITM.MI → RANGING score:63 H60:0.38 regime:LATERALE
+2026-12-23 02:43:01,078 [WARNING] LITH.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/LITH.MI?interval=1d&period1=1734921780&period2=1797993780&events=history&includeAdjustedClose=true
+2026-12-23 02:43:01,129 [INFO] [349/701] LITU.MI → RANGING score:59 H60:0.306 regime:TRANSIZIONE
+2026-12-23 02:43:01,170 [INFO] [350/701] LNGA.MI → RANGING score:8 H60:0.373 regime:LATERALE
+2026-12-23 02:43:01,191 [WARNING] LNGE.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/LNGE.MI?interval=1d&period1=1734921781&period2=1797993781&events=history&includeAdjustedClose=true
+2026-12-23 02:43:01,235 [WARNING] LQDA.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/LQDA.MI?interval=1d&period1=1734921781&period2=1797993781&events=history&includeAdjustedClose=true
+2026-12-23 02:43:01,273 [INFO] [352/701] LOCK.MI → RANGING score:64 H60:0.463 regime:TRANSIZIONE
+2026-12-23 02:43:01,367 [WARNING] LQDAH.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/LQDAH.MI?interval=1d&period1=1734921781&period2=1797993781&events=history&includeAdjustedClose=true
+2026-12-23 02:43:01,515 [INFO] [354/701] LQQ.MI → RANGING score:55 H60:0.239 regime:RIBASSO
+2026-12-23 02:43:01,632 [INFO] [356/701] LTAM.MI → SELL score:22 H60:0.445 regime:RIBASSO
+2026-12-23 02:43:01,681 [WARNING] LUSB.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/LUSB.MI?interval=1d&period1=1734921781&period2=1797993781&events=history&includeAdjustedClose=true
+2026-12-23 02:43:01,727 [INFO] [357/701] MACV.MI → SELL score:12 H60:0.348 regime:LATERALE
+2026-12-23 02:43:01,817 [INFO] [358/701] MAGR.MI → SELL score:40 H60:0.229 regime:LATERALE
+2026-12-23 02:43:01,920 [WARNING] KARS.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/KARS.MI?interval=1d&period1=1734921779&period2=1797993779&events=history&includeAdjustedClose=true
+2026-12-23 02:43:01,937 [INFO] [359/701] MATW.MI → SELL score:18 H60:0.239 regime:LATERALE
+2026-12-23 02:43:02,033 [INFO] [360/701] MCHT.MI → RANGING score:62 H60:0.22 regime:LATERALE
+2026-12-23 02:43:02,085 [WARNING] MET2.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/MET2.MI?interval=1d&period1=1734921782&period2=1797993782&events=history&includeAdjustedClose=true
+2026-12-23 02:43:02,324 [WARNING] KOIN.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/KOIN.MI?interval=1d&period1=1734921780&period2=1797993780&events=history&includeAdjustedClose=true
+2026-12-23 02:43:02,998 [INFO] [362/701] METAA.MI → SELL score:27 H60:0.237 regime:LATERALE
+2026-12-23 02:43:03,090 [INFO] [363/701] METE.MI → RANGING score:52 H60:0.249 regime:TRANSIZIONE
+2026-12-23 02:43:03,145 [WARNING] LITH.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/LITH.MI?interval=1d&period1=1734921780&period2=1797993780&events=history&includeAdjustedClose=true
+2026-12-23 02:43:03,182 [INFO] [364/701] MEUD.MI → SELL score:18 H60:0.256 regime:LATERALE
+2026-12-23 02:43:03,248 [WARNING] LNGE.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/LNGE.MI?interval=1d&period1=1734921781&period2=1797993781&events=history&includeAdjustedClose=true
+2026-12-23 02:43:03,326 [WARNING] LQDA.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/LQDA.MI?interval=1d&period1=1734921781&period2=1797993781&events=history&includeAdjustedClose=true
+2026-12-23 02:43:03,365 [INFO] [367/701] MJMT.DE → SELL score:18 H60:0.167 regime:LATERALE
+2026-12-23 02:43:03,399 [INFO] [368/701] MILL.MI → RANGING score:12 H60:0.153 regime:LATERALE
+2026-12-23 02:43:03,444 [WARNING] LQDAH.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/LQDAH.MI?interval=1d&period1=1734921781&period2=1797993781&events=history&includeAdjustedClose=true
+2026-12-23 02:43:03,465 [WARNING] MSF2.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/MSF2.MI?interval=1d&period1=1734921783&period2=1797993783&events=history&includeAdjustedClose=true
+2026-12-23 02:43:03,482 [INFO] [369/701] MODR.MI → SELL score:13 H60:0.258 regime:LATERALE
+2026-12-23 02:43:03,565 [WARNING] MSTR2.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/MSTR2.MI?interval=1d&period1=1734921783&period2=1797993783&events=history&includeAdjustedClose=true
+2026-12-23 02:43:03,739 [WARNING] LUSB.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/LUSB.MI?interval=1d&period1=1734921781&period2=1797993781&events=history&includeAdjustedClose=true
+2026-12-23 02:43:04,174 [WARNING] MET2.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/MET2.MI?interval=1d&period1=1734921782&period2=1797993782&events=history&includeAdjustedClose=true
+2026-12-23 02:43:05,530 [WARNING] MSF2.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/MSF2.MI?interval=1d&period1=1734921783&period2=1797993783&events=history&includeAdjustedClose=true
+2026-12-23 02:43:05,626 [WARNING] MSTR2.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/MSTR2.MI?interval=1d&period1=1734921783&period2=1797993783&events=history&includeAdjustedClose=true
+2026-12-23 02:43:05,974 [WARNING] KARS.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/KARS.MI?interval=1d&period1=1734921779&period2=1797993779&events=history&includeAdjustedClose=true
+2026-12-23 02:43:06,379 [WARNING] KOIN.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/KOIN.MI?interval=1d&period1=1734921780&period2=1797993780&events=history&includeAdjustedClose=true
+2026-12-23 02:43:07,209 [WARNING] LITH.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/LITH.MI?interval=1d&period1=1734921780&period2=1797993780&events=history&includeAdjustedClose=true
+2026-12-23 02:43:07,342 [WARNING] LNGE.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/LNGE.MI?interval=1d&period1=1734921781&period2=1797993781&events=history&includeAdjustedClose=true
+2026-12-23 02:43:07,412 [WARNING] LQDA.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/LQDA.MI?interval=1d&period1=1734921781&period2=1797993781&events=history&includeAdjustedClose=true
+2026-12-23 02:43:07,505 [WARNING] LQDAH.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/LQDAH.MI?interval=1d&period1=1734921781&period2=1797993781&events=history&includeAdjustedClose=true
+2026-12-23 02:43:07,825 [WARNING] LUSB.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/LUSB.MI?interval=1d&period1=1734921781&period2=1797993781&events=history&includeAdjustedClose=true
+2026-12-23 02:43:08,241 [WARNING] MET2.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/MET2.MI?interval=1d&period1=1734921782&period2=1797993782&events=history&includeAdjustedClose=true
+2026-12-23 02:43:09,596 [WARNING] MSF2.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/MSF2.MI?interval=1d&period1=1734921783&period2=1797993783&events=history&includeAdjustedClose=true
+2026-12-23 02:43:09,731 [WARNING] MSTR2.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/MSTR2.MI?interval=1d&period1=1734921783&period2=1797993783&events=history&includeAdjustedClose=true
+2026-12-23 02:43:12,072 [INFO] [371/701] MTVR.DE → RANGING score:52 H60:0.334 regime:LATERALE
+2026-12-23 02:43:12,177 [INFO] [372/701] MVOL.MI → SELL score:16 H60:0.349 regime:TRANSIZIONE
+2026-12-23 02:43:12,233 [WARNING] NATO.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/NATO.DE?interval=1d&period1=1734921792&period2=1797993792&events=history&includeAdjustedClose=true
+2026-12-23 02:43:12,474 [INFO] [374/701] NATO.MI → RANGING score:46 H60:0.532 regime:TRANSIZIONE
+2026-12-23 02:43:12,573 [INFO] [375/701] NCLR.MI → RANGING score:58 H60:0.271 regime:LATERALE
+2026-12-23 02:43:12,687 [INFO] [376/701] NGAS.MI → RANGING score:33 H60:0.406 regime:LATERALE
+2026-12-23 02:43:12,795 [INFO] [377/701] NICK.MI → SELL score:16 H60:0.116 regime:LATERALE
+2026-12-23 02:43:12,886 [INFO] [378/701] NTSG.MI → RANGING score:36 H60:0.153 regime:LATERALE
+2026-12-23 02:43:12,971 [INFO] [379/701] NTSZ.DE → RANGING score:9 H60:0.297 regime:LATERALE
+2026-12-23 02:43:13,069 [INFO] [380/701] NUCL.MI → BUY1 score:60 H60:0.31 regime:LATERALE
+2026-12-23 02:43:13,164 [INFO] [381/701] NUKL.DE → BUY1 score:60 H60:0.311 regime:LATERALE
+2026-12-23 02:43:13,247 [WARNING] NVD2.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/NVD2.MI?interval=1d&period1=1734921793&period2=1797993793&events=history&includeAdjustedClose=true
+2026-12-23 02:43:13,300 [INFO] [383/701] OCEAN.MI → SELL score:18 H60:0.332 regime:TRANSIZIONE
+2026-12-23 02:43:13,392 [INFO] [385/701] OIH.MI → SELL score:10 H60:0.251 regime:LATERALE
+2026-12-23 02:43:13,433 [INFO] [387/701] OVER.MI → BUY3 score:86 H60:0.1 regime:SALITA
+2026-12-23 02:43:13,486 [INFO] [388/701] PAVE.MI → SELL score:47 H60:0.136 regime:LATERALE
+2026-12-23 02:43:13,555 [INFO] [390/701] PHAG.MI → SELL score:10 H60:0.326 regime:RIBASSO
+2026-12-23 02:43:13,556 [INFO] [391/701] PHAU.MI → RANGING score:33 H60:0.363 regime:LATERALE
+2026-12-23 02:43:13,621 [WARNING] PRAT.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/PRAT.MI?interval=1d&period1=1734921793&period2=1797993793&events=history&includeAdjustedClose=true
+2026-12-23 02:43:13,621 [WARNING] PLTR2.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/PLTR2.MI?interval=1d&period1=1734921793&period2=1797993793&events=history&includeAdjustedClose=true
+2026-12-23 02:43:13,638 [INFO] [392/701] PHPD.MI → WATCH score:47 H60:0.26 regime:TRANSIZIONE
+2026-12-23 02:43:13,669 [INFO] [393/701] PHPT.MI → RANGING score:40 H60:0.25 regime:TRANSIZIONE
+2026-12-23 02:43:13,786 [INFO] [394/701] PRY.MI → RANGING score:50 H60:0.285 regime:LATERALE
+2026-12-23 02:43:13,817 [INFO] [395/701] QQQ3.MI → RANGING score:54 H60:0.244 regime:LATERALE
+2026-12-23 02:43:13,868 [WARNING] QQQ3S.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/QQQ3S.MI?interval=1d&period1=1734921793&period2=1797993793&events=history&includeAdjustedClose=true
+2026-12-23 02:43:13,904 [INFO] [397/701] QTOP.MI → RANGING score:54 H60:0.237 regime:LATERALE
+2026-12-23 02:43:13,935 [INFO] [398/701] RACE.MI → RANGING score:39 H60:0.19 regime:LATERALE
+2026-12-23 02:43:14,038 [INFO] [399/701] RARE.MI → WATCH score:49 H60:0.345 regime:LATERALE
+2026-12-23 02:43:14,051 [INFO] [400/701] RAYZ.MI → WATCH score:60 H60:0.37 regime:TRANSIZIONE
+2026-12-23 02:43:14,139 [WARNING] RBOT.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/RBOT.DE?interval=1d&period1=1734921794&period2=1797993794&events=history&includeAdjustedClose=true
+2026-12-23 02:43:14,147 [INFO] [401/701] RBOT.MI → RANGING score:59 H60:0.25 regime:LATERALE
+2026-12-23 02:43:14,268 [INFO] [403/701] REMX.MI → BUY1 score:62 H60:0.34 regime:TRANSIZIONE
+2026-12-23 02:43:14,322 [WARNING] NATO.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/NATO.DE?interval=1d&period1=1734921792&period2=1797993792&events=history&includeAdjustedClose=true
+2026-12-23 02:43:14,359 [INFO] [404/701] RENW.MI → BUY1 score:65 H60:0.263 regime:LATERALE
+2026-12-23 02:43:14,391 [INFO] [405/701] REUSE.MI → SELL score:18 H60:0.244 regime:LATERALE
+2026-12-23 02:43:14,482 [INFO] [406/701] ROBO.MI → RANGING score:51 H60:0.247 regime:LATERALE
+2026-12-23 02:43:14,513 [INFO] [407/701] RHM.DE → RANGING score:37 H60:0.58 regime:LATERALE
+2026-12-23 02:43:14,600 [WARNING] SAMZ.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/SAMZ.MI?interval=1d&period1=1734921794&period2=1797993794&events=history&includeAdjustedClose=true
+2026-12-23 02:43:14,610 [INFO] [408/701] ROE.MI → SELL score:18 H60:0.231 regime:LATERALE
+2026-12-23 02:43:14,742 [INFO] [409/701] SAP.DE → RANGING score:49 H60:0.525 regime:TRANSIZIONE
+2026-12-23 02:43:14,838 [INFO] [410/701] SAUDI.MI → SELL score:31 H60:0.43 regime:LATERALE
+2026-12-23 02:43:14,926 [INFO] [411/701] SBIO.MI → RANGING score:48 H60:0.252 regime:TRANSIZIONE
+2026-12-23 02:43:15,021 [INFO] [412/701] SCITY.MI → SELL score:30 H60:0.271 regime:LATERALE
+2026-12-23 02:43:15,078 [WARNING] SCRU.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/SCRU.MI?interval=1d&period1=1734921795&period2=1797993795&events=history&includeAdjustedClose=true
+2026-12-23 02:43:15,301 [WARNING] NVD2.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/NVD2.MI?interval=1d&period1=1734921793&period2=1797993793&events=history&includeAdjustedClose=true
+2026-12-23 02:43:15,657 [WARNING] SDS.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/SDS.MI?interval=1d&period1=1734921795&period2=1797993795&events=history&includeAdjustedClose=true
+2026-12-23 02:43:15,675 [WARNING] PRAT.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/PRAT.MI?interval=1d&period1=1734921793&period2=1797993793&events=history&includeAdjustedClose=true
+2026-12-23 02:43:15,692 [WARNING] PLTR2.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/PLTR2.MI?interval=1d&period1=1734921793&period2=1797993793&events=history&includeAdjustedClose=true
+2026-12-23 02:43:15,847 [INFO] [415/701] SEMA.MI → BUY1 score:62 H60:0.244 regime:LATERALE
+2026-12-23 02:43:15,940 [WARNING] QQQ3S.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/QQQ3S.MI?interval=1d&period1=1734921793&period2=1797993793&events=history&includeAdjustedClose=true
+2026-12-23 02:43:15,948 [INFO] [416/701] SEME.MI → RANGING score:51 H60:0.212 regime:LATERALE
+2026-12-23 02:43:16,010 [WARNING] SEMI.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/SEMI.DE?interval=1d&period1=1734921795&period2=1797993795&events=history&includeAdjustedClose=true
+2026-12-23 02:43:16,275 [WARNING] RBOT.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/RBOT.DE?interval=1d&period1=1734921794&period2=1797993794&events=history&includeAdjustedClose=true
+2026-12-23 02:43:16,713 [WARNING] SAMZ.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/SAMZ.MI?interval=1d&period1=1734921794&period2=1797993794&events=history&includeAdjustedClose=true
+2026-12-23 02:43:17,132 [WARNING] SCRU.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/SCRU.MI?interval=1d&period1=1734921795&period2=1797993795&events=history&includeAdjustedClose=true
+2026-12-23 02:43:17,715 [WARNING] SDS.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/SDS.MI?interval=1d&period1=1734921795&period2=1797993795&events=history&includeAdjustedClose=true
+2026-12-23 02:43:18,066 [WARNING] SEMI.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/SEMI.DE?interval=1d&period1=1734921795&period2=1797993795&events=history&includeAdjustedClose=true
+2026-12-23 02:43:18,384 [WARNING] NATO.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/NATO.DE?interval=1d&period1=1734921792&period2=1797993792&events=history&includeAdjustedClose=true
+2026-12-23 02:43:19,358 [WARNING] NVD2.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/NVD2.MI?interval=1d&period1=1734921793&period2=1797993793&events=history&includeAdjustedClose=true
+2026-12-23 02:43:19,747 [WARNING] PLTR2.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/PLTR2.MI?interval=1d&period1=1734921793&period2=1797993793&events=history&includeAdjustedClose=true
+2026-12-23 02:43:19,758 [WARNING] PRAT.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/PRAT.MI?interval=1d&period1=1734921793&period2=1797993793&events=history&includeAdjustedClose=true
+2026-12-23 02:43:20,009 [WARNING] QQQ3S.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/QQQ3S.MI?interval=1d&period1=1734921793&period2=1797993793&events=history&includeAdjustedClose=true
+2026-12-23 02:43:20,337 [WARNING] RBOT.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/RBOT.DE?interval=1d&period1=1734921794&period2=1797993794&events=history&includeAdjustedClose=true
+2026-12-23 02:43:20,770 [WARNING] SAMZ.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/SAMZ.MI?interval=1d&period1=1734921794&period2=1797993794&events=history&includeAdjustedClose=true
+2026-12-23 02:43:21,188 [WARNING] SCRU.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/SCRU.MI?interval=1d&period1=1734921795&period2=1797993795&events=history&includeAdjustedClose=true
+2026-12-23 02:43:21,774 [WARNING] SDS.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/SDS.MI?interval=1d&period1=1734921795&period2=1797993795&events=history&includeAdjustedClose=true
+2026-12-23 02:43:22,126 [WARNING] SEMI.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/SEMI.DE?interval=1d&period1=1734921795&period2=1797993795&events=history&includeAdjustedClose=true
+2026-12-23 02:43:24,489 [INFO] [418/701] SEML.MI → BUY2 score:79 H60:0.298 regime:LATERALE
+2026-12-23 02:43:24,591 [INFO] [419/701] SGBS.MI → RANGING score:34 H60:0.372 regime:LATERALE
+2026-12-23 02:43:24,706 [INFO] [420/701] SGLD.MI → RANGING score:31 H60:0.363 regime:LATERALE
+2026-12-23 02:43:24,764 [WARNING] SGOL.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/SGOL.MI?interval=1d&period1=1734921804&period2=1797993804&events=history&includeAdjustedClose=true
+2026-12-23 02:43:25,462 [INFO] [422/701] SHL.DE → RANGING score:59 H60:0.473 regime:TRANSIZIONE
+2026-12-23 02:43:25,554 [WARNING] SHLD.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/SHLD.DE?interval=1d&period1=1734921805&period2=1797993805&events=history&includeAdjustedClose=true
+2026-12-23 02:43:25,860 [INFO] [425/701] SILV.MI → SELL score:16 H60:0.349 regime:LATERALE
+2026-12-23 02:43:25,892 [INFO] [426/701] SIE.DE → RANGING score:9 H60:0.22 regime:LATERALE
+2026-12-23 02:43:25,981 [INFO] [427/701] SJPA.MI → SELL score:37 H60:0.305 regime:LATERALE
+2026-12-23 02:43:26,014 [INFO] [428/701] SMART.MI → WATCH score:10 H60:0.1 regime:SALITA
+2026-12-23 02:43:26,154 [INFO] [430/701] SMH.MI → RANGING score:50 H60:0.197 regime:LATERALE
+2026-12-23 02:43:26,154 [INFO] [431/701] SMEA.MI → SELL score:19 H60:0.262 regime:LATERALE
+2026-12-23 02:43:26,238 [INFO] [432/701] SMCX.MI → SELL score:18 H60:0.353 regime:LATERALE
+2026-12-23 02:43:26,268 [INFO] [433/701] SNSR.MI → BUY2 score:75 H60:0.427 regime:SALITA
+2026-12-23 02:43:26,300 [INFO] [434/701] SNGA.MI → RANGING score:73 H60:0.328 regime:LATERALE
+2026-12-23 02:43:26,333 [WARNING] SNVD.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/SNVD.MI?interval=1d&period1=1734921806&period2=1797993806&events=history&includeAdjustedClose=true
+2026-12-23 02:43:26,388 [INFO] [436/701] SOYB.MI → RANGING score:28 H60:0.603 regime:TRANSIZIONE
+2026-12-23 02:43:26,421 [INFO] [437/701] SP1E.MI → SELL score:48 H60:0.229 regime:LATERALE
+2026-12-23 02:43:26,451 [INFO] [438/701] SOLR.MI → RANGING score:61 H60:0.41 regime:LATERALE
+2026-12-23 02:43:26,503 [WARNING] SPRT.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/SPRT.DE?interval=1d&period1=1734921806&period2=1797993806&events=history&includeAdjustedClose=true
+2026-12-23 02:43:26,537 [INFO] [439/701] SP5A.MI → WATCH score:53 H60:0.183 regime:LATERALE
+2026-12-23 02:43:26,572 [INFO] [440/701] SPP5.DE → BUY3 score:81 H60:0.219 regime:SALITA
+2026-12-23 02:43:26,635 [INFO] [441/701] SPXE.MI → SELL score:41 H60:0.22 regime:TRANSIZIONE
+2026-12-23 02:43:26,667 [INFO] [442/701] SPYX.DE → RANGING score:45 H60:0.411 regime:LATERALE
+2026-12-23 02:43:26,756 [INFO] [443/701] SRIUC.MI → BUY3 score:83 H60:0.159 regime:LATERALE
+2026-12-23 02:43:26,794 [INFO] [445/701] SRSA.MI → SELL score:18 H60:0.308 regime:LATERALE
+2026-12-23 02:43:26,849 [WARNING] SGOL.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/SGOL.MI?interval=1d&period1=1734921804&period2=1797993804&events=history&includeAdjustedClose=true
+2026-12-23 02:43:26,900 [INFO] [446/701] STAW.MI → SELL score:40 H60:0.436 regime:TRANSIZIONE
+2026-12-23 02:43:26,921 [INFO] [447/701] SSIL.MI → BUY1 score:15 H60:0.316 regime:SALITA
+2026-12-23 02:43:26,956 [INFO] [448/701] SRT.DE → RANGING score:68 H60:0.329 regime:TRANSIZIONE
+2026-12-23 02:43:27,049 [INFO] [449/701] STKX.MI → RANGING score:51 H60:0.227 regime:TRANSIZIONE
+2026-12-23 02:43:27,079 [INFO] [450/701] STPX.MI → SELL score:25 H60:0.211 regime:TRANSIZIONE
+2026-12-23 02:43:27,111 [INFO] [451/701] STNX.MI → SELL score:18 H60:0.485 regime:TRANSIZIONE
+2026-12-23 02:43:27,175 [INFO] [452/701] STQX.MI → SELL score:21 H60:0.249 regime:LATERALE
+2026-12-23 02:43:27,179 [WARNING] STSL.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STSL.MI?interval=1d&period1=1734921807&period2=1797993807&events=history&includeAdjustedClose=true
+2026-12-23 02:43:27,209 [INFO] [454/701] STRX.MI → SELL score:19 H60:0.369 regime:LATERALE
+2026-12-23 02:43:27,299 [INFO] [455/701] STSX.MI → SELL score:31 H60:0.438 regime:RIBASSO
+2026-12-23 02:43:27,328 [INFO] [456/701] STTX.MI → WATCH score:61 H60:0.18 regime:TRANSIZIONE
+2026-12-23 02:43:27,371 [INFO] [457/701] STUX.MI → SELL score:17 H60:0.278 regime:TRANSIZIONE
+2026-12-23 02:43:27,374 [WARNING] STWD.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWD.DE?interval=1d&period1=1734921807&period2=1797993807&events=history&includeAdjustedClose=true
+2026-12-23 02:43:27,383 [WARNING] STWE.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWE.DE?interval=1d&period1=1734921807&period2=1797993807&events=history&includeAdjustedClose=true
+2026-12-23 02:43:27,422 [WARNING] STWF.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWF.DE?interval=1d&period1=1734921807&period2=1797993807&events=history&includeAdjustedClose=true
+2026-12-23 02:43:27,639 [WARNING] SHLD.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/SHLD.DE?interval=1d&period1=1734921805&period2=1797993805&events=history&includeAdjustedClose=true
+2026-12-23 02:43:27,831 [WARNING] STWH.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWH.DE?interval=1d&period1=1734921807&period2=1797993807&events=history&includeAdjustedClose=true
+2026-12-23 02:43:28,183 [WARNING] STWI.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWI.DE?interval=1d&period1=1734921808&period2=1797993808&events=history&includeAdjustedClose=true
+2026-12-23 02:43:28,386 [WARNING] SNVD.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/SNVD.MI?interval=1d&period1=1734921806&period2=1797993806&events=history&includeAdjustedClose=true
+2026-12-23 02:43:28,559 [WARNING] SPRT.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/SPRT.DE?interval=1d&period1=1734921806&period2=1797993806&events=history&includeAdjustedClose=true
+2026-12-23 02:43:29,232 [WARNING] STSL.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STSL.MI?interval=1d&period1=1734921807&period2=1797993807&events=history&includeAdjustedClose=true
+2026-12-23 02:43:29,428 [WARNING] STWD.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWD.DE?interval=1d&period1=1734921807&period2=1797993807&events=history&includeAdjustedClose=true
+2026-12-23 02:43:29,458 [WARNING] STWE.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWE.DE?interval=1d&period1=1734921807&period2=1797993807&events=history&includeAdjustedClose=true
+2026-12-23 02:43:29,477 [WARNING] STWF.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWF.DE?interval=1d&period1=1734921807&period2=1797993807&events=history&includeAdjustedClose=true
+2026-12-23 02:43:29,890 [WARNING] STWH.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWH.DE?interval=1d&period1=1734921807&period2=1797993807&events=history&includeAdjustedClose=true
+2026-12-23 02:43:30,267 [WARNING] STWI.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWI.DE?interval=1d&period1=1734921808&period2=1797993808&events=history&includeAdjustedClose=true
+2026-12-23 02:43:30,951 [WARNING] SGOL.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/SGOL.MI?interval=1d&period1=1734921804&period2=1797993804&events=history&includeAdjustedClose=true
+2026-12-23 02:43:31,697 [WARNING] SHLD.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/SHLD.DE?interval=1d&period1=1734921805&period2=1797993805&events=history&includeAdjustedClose=true
+2026-12-23 02:43:32,442 [WARNING] SNVD.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/SNVD.MI?interval=1d&period1=1734921806&period2=1797993806&events=history&includeAdjustedClose=true
+2026-12-23 02:43:32,626 [WARNING] SPRT.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/SPRT.DE?interval=1d&period1=1734921806&period2=1797993806&events=history&includeAdjustedClose=true
+2026-12-23 02:43:33,290 [WARNING] STSL.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STSL.MI?interval=1d&period1=1734921807&period2=1797993807&events=history&includeAdjustedClose=true
+2026-12-23 02:43:33,489 [WARNING] STWD.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWD.DE?interval=1d&period1=1734921807&period2=1797993807&events=history&includeAdjustedClose=true
+2026-12-23 02:43:33,535 [WARNING] STWF.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWF.DE?interval=1d&period1=1734921807&period2=1797993807&events=history&includeAdjustedClose=true
+2026-12-23 02:43:33,557 [WARNING] STWE.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWE.DE?interval=1d&period1=1734921807&period2=1797993807&events=history&includeAdjustedClose=true
+2026-12-23 02:43:33,977 [WARNING] STWH.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWH.DE?interval=1d&period1=1734921807&period2=1797993807&events=history&includeAdjustedClose=true
+2026-12-23 02:43:34,323 [WARNING] STWI.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWI.DE?interval=1d&period1=1734921808&period2=1797993808&events=history&includeAdjustedClose=true
+2026-12-23 02:43:37,008 [WARNING] STWM.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWM.DE?interval=1d&period1=1734921816&period2=1797993816&events=history&includeAdjustedClose=true
+2026-12-23 02:43:37,749 [WARNING] STWR.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWR.DE?interval=1d&period1=1734921817&period2=1797993817&events=history&includeAdjustedClose=true
+2026-12-23 02:43:38,509 [WARNING] STWS.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWS.DE?interval=1d&period1=1734921818&period2=1797993818&events=history&includeAdjustedClose=true
+2026-12-23 02:43:38,681 [WARNING] STWT.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWT.DE?interval=1d&period1=1734921818&period2=1797993818&events=history&includeAdjustedClose=true
+2026-12-23 02:43:39,065 [WARNING] STWM.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWM.DE?interval=1d&period1=1734921816&period2=1797993816&events=history&includeAdjustedClose=true
+2026-12-23 02:43:39,356 [WARNING] STWU.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWU.DE?interval=1d&period1=1734921819&period2=1797993819&events=history&includeAdjustedClose=true
+2026-12-23 02:43:39,584 [INFO] [468/701] STWX.MI → SELL score:21 H60:0.476 regime:RIBASSO
+2026-12-23 02:43:39,643 [INFO] [469/701] STZX.MI → SELL score:16 H60:0.211 regime:LATERALE
+2026-12-23 02:43:39,682 [INFO] [470/701] SUGA.MI → RANGING score:59 H60:0.391 regime:LATERALE
+2026-12-23 02:43:39,716 [INFO] [471/701] SUSW.MI → WATCH score:52 H60:0.24 regime:LATERALE
+2026-12-23 02:43:39,802 [INFO] [472/701] SWDA.MI → SELL score:40 H60:0.188 regime:LATERALE
+2026-12-23 02:43:39,819 [WARNING] STWR.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWR.DE?interval=1d&period1=1734921817&period2=1797993817&events=history&includeAdjustedClose=true
+2026-12-23 02:43:39,849 [INFO] [473/701] SWRD.MI → SELL score:40 H60:0.185 regime:LATERALE
+2026-12-23 02:43:39,866 [INFO] [474/701] SXLB.MI → SELL score:19 H60:0.297 regime:LATERALE
+2026-12-23 02:43:39,959 [INFO] [475/701] SXLF.MI → SELL score:15 H60:0.377 regime:TRANSIZIONE
+2026-12-23 02:43:40,026 [INFO] [477/701] SXLC.MI → WATCH score:55 H60:0.54 regime:LATERALE
+2026-12-23 02:43:40,027 [INFO] [478/701] SXLE.MI → SELL score:19 H60:0.47 regime:LATERALE
+2026-12-23 02:43:40,113 [INFO] [479/701] SXLI.MI → SELL score:45 H60:0.126 regime:LATERALE
+2026-12-23 02:43:40,145 [INFO] [480/701] SXLK.MI → RANGING score:56 H60:0.211 regime:TRANSIZIONE
+2026-12-23 02:43:40,205 [INFO] [481/701] SXLU.MI → SELL score:20 H60:0.396 regime:TRANSIZIONE
+2026-12-23 02:43:40,207 [INFO] [482/701] SXLP.MI → SELL score:44 H60:0.424 regime:LATERALE
+2026-12-23 02:43:40,253 [INFO] [483/701] SXLV.MI → RANGING score:17 H60:0.387 regime:TRANSIZIONE
+2026-12-23 02:43:40,289 [INFO] [484/701] SXLY.MI → WATCH score:60 H60:0.196 regime:LATERALE
+2026-12-23 02:43:40,349 [INFO] [486/701] SXR1.DE → SELL score:13 H60:0.296 regime:TRANSIZIONE
+2026-12-23 02:43:40,385 [INFO] [487/701] SXRP.DE → SELL score:23 H60:0.331 regime:SALITA
+2026-12-23 02:43:40,389 [INFO] [488/701] SXRT.DE → SELL score:14 H60:0.249 regime:LATERALE
+2026-12-23 02:43:40,424 [INFO] [489/701] SXRU.DE → SELL score:19 H60:0.259 regime:LATERALE
+2026-12-23 02:43:40,478 [WARNING] TECL.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/TECL.MI?interval=1d&period1=1734921820&period2=1797993820&events=history&includeAdjustedClose=true
+2026-12-23 02:43:40,480 [INFO] [490/701] SXRW.DE → SELL score:19 H60:0.247 regime:LATERALE
+2026-12-23 02:43:40,502 [INFO] [491/701] T10A.MI → BUY2 score:75 H60:0.29 regime:SALITA
+2026-12-23 02:43:40,557 [INFO] [492/701] TDIV.MI → SELL score:19 H60:0.216 regime:TRANSIZIONE
+2026-12-23 02:43:40,571 [INFO] [493/701] TELE.MI → BUY2 score:73 H60:0.23 regime:LATERALE
+2026-12-23 02:43:40,597 [INFO] [494/701] TIP1A.MI → BUY3 score:82 H60:0.21 regime:SALITA
+2026-12-23 02:43:40,638 [INFO] [495/701] TLCO.MI → BUY2 score:74 H60:0.389 regime:SALITA
+2026-12-23 02:43:40,641 [WARNING] TPAY.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/TPAY.DE?interval=1d&period1=1734921820&period2=1797993820&events=history&includeAdjustedClose=true
+2026-12-23 02:43:40,646 [WARNING] STWS.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWS.DE?interval=1d&period1=1734921818&period2=1797993818&events=history&includeAdjustedClose=true
+2026-12-23 02:43:40,680 [INFO] [496/701] TNO.MI → RANGING score:58 H60:0.29 regime:RIBASSO
+2026-12-23 02:43:40,715 [WARNING] TSL2.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/TSL2.MI?interval=1d&period1=1734921820&period2=1797993820&events=history&includeAdjustedClose=true
+2026-12-23 02:43:40,715 [INFO] [497/701] TRVL.MI → SELL score:19 H60:0.292 regime:LATERALE
+2026-12-23 02:43:40,765 [WARNING] STWT.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWT.DE?interval=1d&period1=1734921818&period2=1797993818&events=history&includeAdjustedClose=true
+2026-12-23 02:43:40,811 [INFO] [498/701] TUR.MI → BUY1 score:70 H60:0.381 regime:LATERALE
+2026-12-23 02:43:40,833 [INFO] [499/701] U3O8.MI → RANGING score:61 H60:0.273 regime:LATERALE
+2026-12-23 02:43:40,886 [WARNING] UCO2.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/UCO2.MI?interval=1d&period1=1734921820&period2=1797993820&events=history&includeAdjustedClose=true
+2026-12-23 02:43:40,954 [INFO] [500/701] UCG.MI → RANGING score:72 H60:0.391 regime:LATERALE
+2026-12-23 02:43:41,076 [INFO] [501/701] UCRP.MI → WATCH score:79 H60:0.179 regime:SALITA
+2026-12-23 02:43:41,171 [WARNING] UCYB.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/UCYB.MI?interval=1d&period1=1734921821&period2=1797993821&events=history&includeAdjustedClose=true
+2026-12-23 02:43:41,449 [WARNING] STWU.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWU.DE?interval=1d&period1=1734921819&period2=1797993819&events=history&includeAdjustedClose=true
+2026-12-23 02:43:42,543 [WARNING] TECL.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/TECL.MI?interval=1d&period1=1734921820&period2=1797993820&events=history&includeAdjustedClose=true
+2026-12-23 02:43:42,738 [WARNING] TPAY.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/TPAY.DE?interval=1d&period1=1734921820&period2=1797993820&events=history&includeAdjustedClose=true
+2026-12-23 02:43:42,801 [WARNING] TSL2.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/TSL2.MI?interval=1d&period1=1734921820&period2=1797993820&events=history&includeAdjustedClose=true
+2026-12-23 02:43:42,949 [WARNING] UCO2.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/UCO2.MI?interval=1d&period1=1734921820&period2=1797993820&events=history&includeAdjustedClose=true
+2026-12-23 02:43:43,133 [WARNING] STWM.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWM.DE?interval=1d&period1=1734921816&period2=1797993816&events=history&includeAdjustedClose=true
+2026-12-23 02:43:43,231 [WARNING] UCYB.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/UCYB.MI?interval=1d&period1=1734921821&period2=1797993821&events=history&includeAdjustedClose=true
+2026-12-23 02:43:43,885 [WARNING] STWR.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWR.DE?interval=1d&period1=1734921817&period2=1797993817&events=history&includeAdjustedClose=true
+2026-12-23 02:43:44,701 [WARNING] STWS.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWS.DE?interval=1d&period1=1734921818&period2=1797993818&events=history&includeAdjustedClose=true
+2026-12-23 02:43:44,858 [WARNING] STWT.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWT.DE?interval=1d&period1=1734921818&period2=1797993818&events=history&includeAdjustedClose=true
+2026-12-23 02:43:45,509 [WARNING] STWU.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/STWU.DE?interval=1d&period1=1734921819&period2=1797993819&events=history&includeAdjustedClose=true
+2026-12-23 02:43:46,606 [WARNING] TECL.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/TECL.MI?interval=1d&period1=1734921820&period2=1797993820&events=history&includeAdjustedClose=true
+2026-12-23 02:43:46,793 [WARNING] TPAY.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/TPAY.DE?interval=1d&period1=1734921820&period2=1797993820&events=history&includeAdjustedClose=true
+2026-12-23 02:43:46,853 [WARNING] TSL2.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/TSL2.MI?interval=1d&period1=1734921820&period2=1797993820&events=history&includeAdjustedClose=true
+2026-12-23 02:43:47,012 [WARNING] UCO2.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/UCO2.MI?interval=1d&period1=1734921820&period2=1797993820&events=history&includeAdjustedClose=true
+2026-12-23 02:43:47,305 [WARNING] UCYB.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/UCYB.MI?interval=1d&period1=1734921821&period2=1797993821&events=history&includeAdjustedClose=true
+2026-12-23 02:43:49,280 [INFO] [503/701] UGAS.MI → RANGING score:44 H60:0.456 regime:RIBASSO
+2026-12-23 02:43:49,394 [INFO] [504/701] UKE.MI → SELL score:19 H60:0.19 regime:LATERALE
+2026-12-23 02:43:49,506 [INFO] [505/701] UNIC.MI → RANGING score:47 H60:0.343 regime:LATERALE
+2026-12-23 02:43:49,563 [WARNING] URAM.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/URAM.DE?interval=1d&period1=1734921829&period2=1797993829&events=history&includeAdjustedClose=true
+2026-12-23 02:43:49,940 [WARNING] URAN.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/URAN.DE?interval=1d&period1=1734921829&period2=1797993829&events=history&includeAdjustedClose=true
+2026-12-23 02:43:50,813 [INFO] [508/701] URNJ.MI → RANGING score:61 H60:0.328 regime:LATERALE
+2026-12-23 02:43:50,924 [INFO] [510/701] URNU.MI → BUY1 score:62 H60:0.275 regime:TRANSIZIONE
+2026-12-23 02:43:50,997 [INFO] [511/701] US1.MI → BUY2 score:74 H60:0.277 regime:SALITA
+2026-12-23 02:43:51,030 [INFO] [512/701] US10C.MI → BUY3 score:81 H60:0.312 regime:SALITA
+2026-12-23 02:43:51,125 [INFO] [513/701] USIG.MI → WATCH score:76 H60:0.1 regime:RIBASSO
+2026-12-23 02:43:51,157 [INFO] [514/701] US7.MI → BUY3 score:83 H60:0.1 regime:SALITA
+2026-12-23 02:43:51,243 [INFO] [515/701] USTEC.MI → SELL score:17 H60:0.234 regime:TRANSIZIONE
+2026-12-23 02:43:51,296 [INFO] [516/701] UTI.MI → SELL score:15 H60:0.283 regime:TRANSIZIONE
+2026-12-23 02:43:51,343 [INFO] [517/701] VAGF.MI → SELL score:23 H60:0.278 regime:SALITA
+2026-12-23 02:43:51,392 [INFO] [518/701] VCDE.MI → SELL score:71 H60:0.368 regime:TRANSIZIONE
+2026-12-23 02:43:51,443 [INFO] [519/701] VDCA.MI → BUY2 score:74 H60:0.278 regime:SALITA
+2026-12-23 02:43:51,487 [INFO] [520/701] VDCE.MI → RANGING score:51 H60:0.404 regime:LATERALE
+2026-12-23 02:43:51,546 [INFO] [522/701] VDEA.MI → BUY2 score:71 H60:0.1 regime:SALITA
+2026-12-23 02:43:51,608 [INFO] [523/701] VDST.MI → BUY2 score:71 H60:0.358 regime:SALITA
+2026-12-23 02:43:51,617 [WARNING] URAM.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/URAM.DE?interval=1d&period1=1734921829&period2=1797993829&events=history&includeAdjustedClose=true
+2026-12-23 02:43:51,646 [INFO] [524/701] VEGI.MI → RANGING score:45 H60:0.276 regime:LATERALE
+2026-12-23 02:43:51,678 [INFO] [525/701] VECA.MI → RANGING score:25 H60:0.223 regime:SALITA
+2026-12-23 02:43:51,774 [INFO] [526/701] VEUR.MI → SELL score:24 H60:0.264 regime:TRANSIZIONE
+2026-12-23 02:43:51,807 [INFO] [527/701] VFEM.MI → RANGING score:58 H60:0.213 regime:LATERALE
+2026-12-23 02:43:51,838 [INFO] [528/701] VGEA.MI → SELL score:27 H60:0.29 regime:TRANSIZIONE
+2026-12-23 02:43:51,895 [INFO] [529/701] VGWE.DE → SELL score:18 H60:0.243 regime:TRANSIZIONE
+2026-12-23 02:43:51,895 [WARNING] VHYD.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/VHYD.MI?interval=1d&period1=1734921831&period2=1797993831&events=history&includeAdjustedClose=true
+2026-12-23 02:43:51,948 [INFO] [530/701] VJPE.MI → SELL score:49 H60:0.271 regime:LATERALE
+2026-12-23 02:43:52,004 [WARNING] URAN.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/URAN.DE?interval=1d&period1=1734921829&period2=1797993829&events=history&includeAdjustedClose=true
+2026-12-23 02:43:52,038 [INFO] [531/701] VNGA20.MI → SELL score:44 H60:0.276 regime:LATERALE
+2026-12-23 02:43:52,071 [INFO] [532/701] VNGA40.MI → SELL score:44 H60:0.253 regime:LATERALE
+2026-12-23 02:43:52,148 [INFO] [533/701] VNGA60.MI → SELL score:40 H60:0.187 regime:LATERALE
+2026-12-23 02:43:52,180 [INFO] [534/701] VNGA80.MI → WATCH score:56 H60:0.198 regime:LATERALE
+2026-12-23 02:43:52,271 [INFO] [535/701] VPN.MI → BUY1 score:75 H60:0.299 regime:LATERALE
+2026-12-23 02:43:52,303 [INFO] [536/701] VOLT.MI → BUY1 score:63 H60:0.345 regime:LATERALE
+2026-12-23 02:43:52,381 [INFO] [537/701] VSCF.MI → SELL score:46 H60:0.163 regime:SALITA
+2026-12-23 02:43:52,410 [INFO] [538/701] VSGF.MI → SELL score:52 H60:0.254 regime:SALITA
+2026-12-23 02:43:52,497 [INFO] [539/701] VUAA.MI → SELL score:38 H60:0.182 regime:LATERALE
+2026-12-23 02:43:52,528 [INFO] [540/701] VUCE.MI → BUY3 score:88 H60:0.1 regime:SALITA
+2026-12-23 02:43:52,625 [INFO] [542/701] VUKG.DE → SELL score:17 H60:0.247 regime:LATERALE
+2026-12-23 02:43:52,662 [INFO] [543/701] VUKE.MI → SELL score:18 H60:0.245 regime:LATERALE
+2026-12-23 02:43:52,759 [INFO] [544/701] VUSA.MI → SELL score:38 H60:0.183 regime:LATERALE
+2026-12-23 02:43:52,821 [INFO] [546/701] VWCE.DE → SELL score:40 H60:0.175 regime:LATERALE
+2026-12-23 02:43:52,822 [INFO] [547/701] WATC.MI → SELL score:33 H60:0.106 regime:RIBASSO
+2026-12-23 02:43:52,861 [WARNING] WATL.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/WATL.MI?interval=1d&period1=1734921832&period2=1797993832&events=history&includeAdjustedClose=true
+2026-12-23 02:43:52,924 [INFO] [550/701] WCBR.MI → RANGING score:62 H60:0.436 regime:SALITA
+2026-12-23 02:43:52,957 [INFO] [551/701] WCLD.MI → SELL score:12 H60:0.437 regime:LATERALE
+2026-12-23 02:43:53,011 [INFO] [552/701] WBLK.MI → SELL score:14 H60:0.121 regime:RIBASSO
+2026-12-23 02:43:53,053 [INFO] [554/701] WDNA.MI → RANGING score:38 H60:0.338 regime:LATERALE
+2026-12-23 02:43:53,108 [WARNING] WEB3.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/WEB3.MI?interval=1d&period1=1734921833&period2=1797993833&events=history&includeAdjustedClose=true
+2026-12-23 02:43:53,109 [INFO] [555/701] WDEF.MI → RANGING score:10 H60:0.478 regime:TRANSIZIONE
+2026-12-23 02:43:53,109 [INFO] [556/701] WEAT.MI → SELL score:16 H60:0.515 regime:RIBASSO
+2026-12-23 02:43:53,206 [INFO] [558/701] WHEA.MI → SELL score:23 H60:0.398 regime:TRANSIZIONE
+2026-12-23 02:43:53,264 [INFO] [559/701] WFIN.MI → SELL score:25 H60:0.318 regime:LATERALE
+2026-12-23 02:43:53,265 [INFO] [560/701] WGRO.MI → SELL score:25 H60:0.219 regime:LATERALE
+2026-12-23 02:43:53,294 [INFO] [561/701] WIND.MI → SELL score:47 H60:0.124 regime:LATERALE
+2026-12-23 02:43:53,308 [WARNING] WLDS.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/WLDS.MI?interval=1d&period1=1734921833&period2=1797993833&events=history&includeAdjustedClose=true
+2026-12-23 02:43:53,401 [INFO] [563/701] WMAT.MI → SELL score:24 H60:0.225 regime:LATERALE
+2026-12-23 02:43:53,476 [INFO] [564/701] WMIB.MI → RANGING score:9 H60:0.325 regime:LATERALE
+2026-12-23 02:43:53,479 [INFO] [565/701] WNAS.MI → RANGING score:53 H60:0.254 regime:LATERALE
+2026-12-23 02:43:53,479 [INFO] [566/701] WMGT.MI → RANGING score:57 H60:0.355 regime:LATERALE
+2026-12-23 02:43:53,526 [INFO] [567/701] WNDE.MI → SELL score:51 H60:0.406 regime:LATERALE
+2026-12-23 02:43:53,530 [WARNING] WNDS.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/WNDS.DE?interval=1d&period1=1734921833&period2=1797993833&events=history&includeAdjustedClose=true
+2026-12-23 02:43:53,570 [INFO] [568/701] WNDY.MI → WATCH score:75 H60:0.304 regime:TRANSIZIONE
+2026-12-23 02:43:53,585 [WARNING] WOOD.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/WOOD.DE?interval=1d&period1=1734921833&period2=1797993833&events=history&includeAdjustedClose=true
+2026-12-23 02:43:53,602 [INFO] [569/701] WNRG.MI → SELL score:19 H60:0.483 regime:TRANSIZIONE
+2026-12-23 02:43:53,688 [INFO] [570/701] WRTY.MI → SELL score:32 H60:0.191 regime:LATERALE
+2026-12-23 02:43:53,729 [INFO] [571/701] WRNW.MI → WATCH score:54 H60:0.358 regime:TRANSIZIONE
+2026-12-23 02:43:53,785 [WARNING] WSML.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/WSML.MI?interval=1d&period1=1734921833&period2=1797993833&events=history&includeAdjustedClose=true
+2026-12-23 02:43:53,786 [INFO] [572/701] WS5X.MI → SELL score:13 H60:0.259 regime:LATERALE
+2026-12-23 02:43:53,859 [INFO] [573/701] WSPE.MI → SELL score:41 H60:0.219 regime:TRANSIZIONE
+2026-12-23 02:43:53,948 [WARNING] VHYD.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/VHYD.MI?interval=1d&period1=1734921831&period2=1797993831&events=history&includeAdjustedClose=true
+2026-12-23 02:43:53,979 [INFO] [574/701] WTAI.MI → RANGING score:51 H60:0.308 regime:LATERALE
+2026-12-23 02:43:54,067 [INFO] [575/701] WTEC.MI → RANGING score:55 H60:0.223 regime:LATERALE
+2026-12-23 02:43:54,158 [INFO] [576/701] WTEL.MI → SELL score:46 H60:0.437 regime:TRANSIZIONE
+2026-12-23 02:43:54,929 [WARNING] WATL.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/WATL.MI?interval=1d&period1=1734921832&period2=1797993832&events=history&includeAdjustedClose=true
+2026-12-23 02:43:55,171 [WARNING] WEB3.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/WEB3.MI?interval=1d&period1=1734921833&period2=1797993833&events=history&includeAdjustedClose=true
+2026-12-23 02:43:55,362 [WARNING] WLDS.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/WLDS.MI?interval=1d&period1=1734921833&period2=1797993833&events=history&includeAdjustedClose=true
+2026-12-23 02:43:55,585 [WARNING] WNDS.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/WNDS.DE?interval=1d&period1=1734921833&period2=1797993833&events=history&includeAdjustedClose=true
+2026-12-23 02:43:55,652 [WARNING] WOOD.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/WOOD.DE?interval=1d&period1=1734921833&period2=1797993833&events=history&includeAdjustedClose=true
+2026-12-23 02:43:55,675 [WARNING] URAM.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/URAM.DE?interval=1d&period1=1734921829&period2=1797993829&events=history&includeAdjustedClose=true
+2026-12-23 02:43:55,843 [WARNING] WSML.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/WSML.MI?interval=1d&period1=1734921833&period2=1797993833&events=history&includeAdjustedClose=true
+2026-12-23 02:43:56,060 [WARNING] URAN.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/URAN.DE?interval=1d&period1=1734921829&period2=1797993829&events=history&includeAdjustedClose=true
+2026-12-23 02:43:57,323 [WARNING] WTEW.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/WTEW.DE?interval=1d&period1=1734921834&period2=1797993834&events=history&includeAdjustedClose=true
+2026-12-23 02:43:58,001 [WARNING] VHYD.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/VHYD.MI?interval=1d&period1=1734921831&period2=1797993831&events=history&includeAdjustedClose=true
+2026-12-23 02:43:58,988 [WARNING] WATL.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/WATL.MI?interval=1d&period1=1734921832&period2=1797993832&events=history&includeAdjustedClose=true
+2026-12-23 02:43:59,225 [WARNING] WEB3.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/WEB3.MI?interval=1d&period1=1734921833&period2=1797993833&events=history&includeAdjustedClose=true
+2026-12-23 02:43:59,382 [WARNING] WTEW.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/WTEW.DE?interval=1d&period1=1734921834&period2=1797993834&events=history&includeAdjustedClose=true
+2026-12-23 02:43:59,415 [WARNING] WLDS.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/WLDS.MI?interval=1d&period1=1734921833&period2=1797993833&events=history&includeAdjustedClose=true
+2026-12-23 02:43:59,641 [WARNING] WNDS.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/WNDS.DE?interval=1d&period1=1734921833&period2=1797993833&events=history&includeAdjustedClose=true
+2026-12-23 02:43:59,708 [WARNING] WOOD.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/WOOD.DE?interval=1d&period1=1734921833&period2=1797993833&events=history&includeAdjustedClose=true
+2026-12-23 02:43:59,934 [WARNING] WSML.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/WSML.MI?interval=1d&period1=1734921833&period2=1797993833&events=history&includeAdjustedClose=true
+2026-12-23 02:44:01,767 [INFO] [578/701] WTI.MI → SELL score:26 H60:0.582 regime:TRANSIZIONE
+2026-12-23 02:44:01,874 [INFO] [579/701] WTRE.MI → BUY1 score:73 H60:0.282 regime:LATERALE
+2026-12-23 02:44:02,000 [INFO] [580/701] WUTI.MI → SELL score:21 H60:0.366 regime:RIBASSO
+2026-12-23 02:44:02,095 [INFO] [582/701] X13E.MI → WATCH score:72 H60:0.256 regime:TRANSIZIONE
+2026-12-23 02:44:02,180 [INFO] [583/701] X25E.MI → RANGING score:21 H60:0.255 regime:TRANSIZIONE
+2026-12-23 02:44:02,211 [INFO] [584/701] XAGZ.MI → RANGING score:36 H60:0.508 regime:RIBASSO
+2026-12-23 02:44:02,308 [INFO] [585/701] XAIX.MI → RANGING score:52 H60:0.35 regime:LATERALE
+2026-12-23 02:44:02,342 [INFO] [586/701] XAIX.DE → RANGING score:52 H60:0.349 regime:LATERALE
+2026-12-23 02:44:02,423 [INFO] [587/701] XBAE.MI → SELL score:45 H60:0.306 regime:LATERALE
+2026-12-23 02:44:02,490 [INFO] [588/701] XBAG.MI → BUY3 score:84 H60:0.108 regime:TRANSIZIONE
+2026-12-23 02:44:02,519 [INFO] [589/701] XBAS.DE → SELL score:6 H60:0.174 regime:RIBASSO
+2026-12-23 02:44:02,617 [INFO] [590/701] XBNK.MI → RANGING score:46 H60:0.468 regime:SALITA
+2026-12-23 02:44:02,651 [INFO] [591/701] XBLC.MI → SELL score:22 H60:0.266 regime:SALITA
+2026-12-23 02:44:02,738 [INFO] [592/701] XCHA.MI → RANGING score:50 H60:0.332 regime:LATERALE
+2026-12-23 02:44:02,770 [INFO] [593/701] XCS3.DE → SELL score:20 H60:0.171 regime:LATERALE
+2026-12-23 02:44:02,862 [INFO] [594/701] XCS5.MI → WATCH score:64 H60:0.542 regime:SALITA
+2026-12-23 02:44:02,893 [INFO] [595/701] XCS4.DE → RANGING score:63 H60:0.218 regime:LATERALE
+2026-12-23 02:44:02,978 [INFO] [596/701] XCTE.MI → RANGING score:52 H60:0.254 regime:LATERALE
+2026-12-23 02:44:03,009 [INFO] [597/701] XD9E.DE → SELL score:28 H60:0.211 regime:TRANSIZIONE
+2026-12-23 02:44:03,065 [WARNING] XDAX.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/XDAX.DE?interval=1d&period1=1734921843&period2=1797993843&events=history&includeAdjustedClose=true
+2026-12-23 02:44:03,101 [INFO] [598/701] XD9U.DE → WATCH score:57 H60:0.187 regime:LATERALE
+2026-12-23 02:44:03,199 [INFO] [599/701] XDAX.MI → SELL score:13 H60:0.344 regime:LATERALE
+2026-12-23 02:44:03,299 [INFO] [600/701] XDBC.MI → SELL score:6 H60:0.521 regime:RIBASSO
+2026-12-23 02:44:03,437 [INFO] [601/701] XDEB.DE → SELL score:16 H60:0.339 regime:TRANSIZIONE
+2026-12-23 02:44:03,446 [WARNING] WTEW.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/WTEW.DE?interval=1d&period1=1734921834&period2=1797993834&events=history&includeAdjustedClose=true
+2026-12-23 02:44:03,548 [INFO] [602/701] XDEE.MI → SELL score:14 H60:0.355 regime:LATERALE
+2026-12-23 02:44:03,638 [INFO] [603/701] XDEM.DE → RANGING score:44 H60:0.312 regime:LATERALE
+2026-12-23 02:44:03,740 [INFO] [604/701] XDEQ.DE → SELL score:44 H60:0.184 regime:LATERALE
+2026-12-23 02:44:03,881 [INFO] [605/701] XDER.MI → RANGING score:43 H60:0.347 regime:TRANSIZIONE
+2026-12-23 02:44:04,029 [INFO] [607/701] XDEV.DE → RANGING score:32 H60:0.282 regime:LATERALE
+2026-12-23 02:44:04,117 [INFO] [608/701] XDEV.MI → RANGING score:57 H60:0.285 regime:LATERALE
+2026-12-23 02:44:04,149 [INFO] [609/701] XDEW.DE → SELL score:43 H60:0.252 regime:TRANSIZIONE
+2026-12-23 02:44:04,236 [INFO] [610/701] XDG3.MI → RANGING score:29 H60:0.249 regime:SALITA
+2026-12-23 02:44:04,267 [INFO] [611/701] XDG6.MI → SELL score:25 H60:0.372 regime:TRANSIZIONE
+2026-12-23 02:44:04,354 [INFO] [612/701] XDG7.MI → BUY2 score:63 H60:0.297 regime:LATERALE
+2026-12-23 02:44:04,383 [INFO] [613/701] XDGI.DE → RANGING score:60 H60:0.225 regime:LATERALE
+2026-12-23 02:44:04,485 [INFO] [614/701] XDGI.MI → SELL score:20 H60:0.35 regime:RIBASSO
+2026-12-23 02:44:04,519 [INFO] [615/701] XDJP.DE → RANGING score:56 H60:0.305 regime:LATERALE
+2026-12-23 02:44:04,572 [INFO] [616/701] XDRE.MI → BUY2 score:74 H60:0.438 regime:SALITA
+2026-12-23 02:44:04,624 [INFO] [617/701] XDW0.MI → SELL score:18 H60:0.48 regime:TRANSIZIONE
+2026-12-23 02:44:04,663 [INFO] [618/701] XDWC.DE → SELL score:45 H60:0.193 regime:LATERALE
+2026-12-23 02:44:04,716 [INFO] [619/701] XDWC.MI → SELL score:44 H60:0.201 regime:LATERALE
+2026-12-23 02:44:04,753 [INFO] [620/701] XDWD.DE → SELL score:40 H60:0.186 regime:LATERALE
+2026-12-23 02:44:04,809 [WARNING] XDWE.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/XDWE.DE?interval=1d&period1=1734921844&period2=1797993844&events=history&includeAdjustedClose=true
+2026-12-23 02:44:04,847 [INFO] [621/701] XDWD.MI → SELL score:40 H60:0.187 regime:LATERALE
+2026-12-23 02:44:04,936 [INFO] [622/701] XDWF.DE → SELL score:18 H60:0.305 regime:TRANSIZIONE
+2026-12-23 02:44:05,039 [INFO] [624/701] XDWF.MI → SELL score:18 H60:0.312 regime:TRANSIZIONE
+2026-12-23 02:44:05,096 [INFO] [625/701] XDWH.DE → SELL score:23 H60:0.401 regime:LATERALE
+2026-12-23 02:44:05,131 [INFO] [626/701] XDWH.MI → SELL score:23 H60:0.402 regime:TRANSIZIONE
+2026-12-23 02:44:05,146 [WARNING] XDAX.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/XDAX.DE?interval=1d&period1=1734921843&period2=1797993843&events=history&includeAdjustedClose=true
+2026-12-23 02:44:05,228 [INFO] [628/701] XDWI.MI → SELL score:43 H60:0.18 regime:LATERALE
+2026-12-23 02:44:05,257 [INFO] [629/701] XDWI.DE → SELL score:43 H60:0.179 regime:LATERALE
+2026-12-23 02:44:05,308 [WARNING] XDWK.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/XDWK.DE?interval=1d&period1=1734921845&period2=1797993845&events=history&includeAdjustedClose=true
+2026-12-23 02:44:05,362 [INFO] [630/701] XDWM.MI → SELL score:19 H60:0.24 regime:LATERALE
+2026-12-23 02:44:05,398 [INFO] [631/701] XDWM.DE → SELL score:19 H60:0.242 regime:LATERALE
+2026-12-23 02:44:05,450 [WARNING] XDWR.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/XDWR.DE?interval=1d&period1=1734921845&period2=1797993845&events=history&includeAdjustedClose=true
+2026-12-23 02:44:05,503 [INFO] [633/701] XDWS.MI → SELL score:33 H60:0.42 regime:TRANSIZIONE
+2026-12-23 02:44:05,547 [INFO] [634/701] XDWS.DE → SELL score:32 H60:0.409 regime:TRANSIZIONE
+2026-12-23 02:44:05,632 [INFO] [635/701] XDWT.DE → RANGING score:55 H60:0.226 regime:LATERALE
+2026-12-23 02:44:05,696 [INFO] [637/701] XDWT.MI → RANGING score:55 H60:0.226 regime:LATERALE
+2026-12-23 02:44:05,731 [INFO] [639/701] XDWU.DE → SELL score:20 H60:0.365 regime:SALITA
+2026-12-23 02:44:05,763 [INFO] [640/701] XDWU.MI → SELL score:20 H60:0.373 regime:SALITA
+2026-12-23 02:44:05,850 [INFO] [641/701] XEON.MI → WATCH score:10 H60:0.135 regime:SALITA
+2026-12-23 02:44:05,911 [INFO] [642/701] XE01.MI → WATCH score:48 H60:0.1 regime:SALITA
+2026-12-23 02:44:05,944 [INFO] [644/701] XESD.DE → SELL score:12 H60:0.202 regime:LATERALE
+2026-12-23 02:44:05,945 [INFO] [645/701] XESC.DE → SELL score:15 H60:0.249 regime:LATERALE
+2026-12-23 02:44:05,958 [WARNING] XESF.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/XESF.DE?interval=1d&period1=1734921845&period2=1797993845&events=history&includeAdjustedClose=true
+2026-12-23 02:44:05,994 [WARNING] XESK.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/XESK.DE?interval=1d&period1=1734921845&period2=1797993845&events=history&includeAdjustedClose=true
+2026-12-23 02:44:06,030 [INFO] [646/701] XFNT.MI → RANGING score:36 H60:0.205 regime:TRANSIZIONE
+2026-12-23 02:44:06,092 [INFO] [647/701] XFVT.MI → WATCH score:80 H60:0.257 regime:LATERALE
+2026-12-23 02:44:06,093 [INFO] [648/701] XG11.MI → RANGING score:32 H60:0.299 regime:LATERALE
+2026-12-23 02:44:06,178 [INFO] [649/701] XG12.MI → SELL score:18 H60:0.147 regime:TRANSIZIONE
+2026-12-23 02:44:06,204 [INFO] [650/701] XGEN.MI → RANGING score:67 H60:0.292 regime:LATERALE
+2026-12-23 02:44:06,236 [INFO] [651/701] XGIN.DE → BUY3 score:85 H60:0.505 regime:LATERALE
+2026-12-23 02:44:06,344 [INFO] [652/701] XGLE.DE → SELL score:23 H60:0.297 regime:SALITA
+2026-12-23 02:44:06,353 [INFO] [653/701] XGLE.MI → SELL score:23 H60:0.289 regime:SALITA
+2026-12-23 02:44:06,375 [INFO] [654/701] XIFE.MI → SELL score:35 H60:0.363 regime:SALITA
+2026-12-23 02:44:06,427 [WARNING] XJPN.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/XJPN.DE?interval=1d&period1=1734921846&period2=1797993846&events=history&includeAdjustedClose=true
+2026-12-23 02:44:06,465 [INFO] [655/701] XLBS.MI → SELL score:18 H60:0.284 regime:TRANSIZIONE
+2026-12-23 02:44:06,494 [INFO] [656/701] XLCS.MI → WATCH score:60 H60:0.534 regime:LATERALE
+2026-12-23 02:44:06,613 [INFO] [657/701] XLES.MI → SELL score:19 H60:0.464 regime:TRANSIZIONE
+2026-12-23 02:44:06,646 [INFO] [658/701] XLFS.MI → SELL score:15 H60:0.381 regime:TRANSIZIONE
+2026-12-23 02:44:06,758 [INFO] [659/701] XLIS.MI → SELL score:45 H60:0.119 regime:LATERALE
+2026-12-23 02:44:06,767 [INFO] [660/701] XLKS.MI → RANGING score:55 H60:0.202 regime:TRANSIZIONE
+2026-12-23 02:44:06,877 [INFO] [661/701] XLPE.MI → SELL score:17 H60:0.405 regime:TRANSIZIONE
+2026-12-23 02:44:06,878 [WARNING] XDWE.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/XDWE.DE?interval=1d&period1=1734921844&period2=1797993844&events=history&includeAdjustedClose=true
+2026-12-23 02:44:06,889 [INFO] [662/701] XLPS.MI → SELL score:44 H60:0.414 regime:TRANSIZIONE
+2026-12-23 02:44:06,990 [INFO] [663/701] XLVS.MI → RANGING score:18 H60:0.386 regime:TRANSIZIONE
+2026-12-23 02:44:07,021 [INFO] [664/701] XLUS.MI → SELL score:20 H60:0.391 regime:TRANSIZIONE
+2026-12-23 02:44:07,110 [INFO] [665/701] XMKA.DE → SELL score:21 H60:0.279 regime:LATERALE
+2026-12-23 02:44:07,151 [INFO] [666/701] XLYS.MI → SELL score:49 H60:0.268 regime:TRANSIZIONE
+2026-12-23 02:44:07,210 [INFO] [667/701] XMME.MI → BUY1 score:61 H60:0.243 regime:LATERALE
+2026-12-23 02:44:07,287 [INFO] [668/701] XMOV.MI → RANGING score:59 H60:0.277 regime:TRANSIZIONE
+2026-12-23 02:44:07,316 [INFO] [669/701] XNGI.MI → RANGING score:51 H60:0.269 regime:LATERALE
+2026-12-23 02:44:07,395 [WARNING] XDWK.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/XDWK.DE?interval=1d&period1=1734921845&period2=1797993845&events=history&includeAdjustedClose=true
+2026-12-23 02:44:07,396 [INFO] [670/701] XNNV.MI → RANGING score:67 H60:0.211 regime:LATERALE
+2026-12-23 02:44:07,426 [INFO] [671/701] XPQP.DE → RANGING score:28 H60:0.303 regime:LATERALE
+2026-12-23 02:44:07,514 [WARNING] XDWR.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/XDWR.DE?interval=1d&period1=1734921845&period2=1797993845&events=history&includeAdjustedClose=true
+2026-12-23 02:44:07,525 [INFO] [672/701] XREA.DE → RANGING score:27 H60:0.291 regime:TRANSIZIONE
+2026-12-23 02:44:07,557 [INFO] [673/701] XQUI.MI → WATCH score:55 H60:0.203 regime:LATERALE
+2026-12-23 02:44:07,645 [INFO] [674/701] XRES.MI → BUY3 score:89 H60:0.308 regime:LATERALE
+2026-12-23 02:44:07,674 [INFO] [675/701] XS8R.MI → SELL score:13 H60:0.543 regime:RIBASSO
+2026-12-23 02:44:07,721 [WARNING] XSCU.DE: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/XSCU.DE?interval=1d&period1=1734921847&period2=1797993847&events=history&includeAdjustedClose=true
+2026-12-23 02:44:07,779 [INFO] [676/701] XSDX.MI → BUY1 score:15 H60:0.341 regime:LATERALE
+2026-12-23 02:44:07,873 [INFO] [677/701] XSFR.MI → BUY1 score:72 H60:0.277 regime:LATERALE
+2026-12-23 02:44:07,967 [INFO] [678/701] XSGI.MI → SELL score:20 H60:0.324 regime:TRANSIZIONE
+2026-12-23 02:44:08,027 [WARNING] XESF.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/XESF.DE?interval=1d&period1=1734921845&period2=1797993845&events=history&includeAdjustedClose=true
+2026-12-23 02:44:08,061 [WARNING] XESK.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/XESK.DE?interval=1d&period1=1734921845&period2=1797993845&events=history&includeAdjustedClose=true
+2026-12-23 02:44:08,073 [INFO] [679/701] XSMI.MI → SELL score:20 H60:0.545 regime:TRANSIZIONE
+2026-12-23 02:44:08,125 [WARNING] XSND.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/XSND.MI?interval=1d&period1=1734921848&period2=1797993848&events=history&includeAdjustedClose=true
+2026-12-23 02:44:08,485 [WARNING] XJPN.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/XJPN.DE?interval=1d&period1=1734921846&period2=1797993846&events=history&includeAdjustedClose=true
+2026-12-23 02:44:09,206 [WARNING] XDAX.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/XDAX.DE?interval=1d&period1=1734921843&period2=1797993843&events=history&includeAdjustedClose=true
+2026-12-23 02:44:09,540 [INFO] [681/701] XSPS.MI → SELL score:30 H60:0.24 regime:SALITA
+2026-12-23 02:44:09,656 [INFO] [682/701] XSX6.MI → SELL score:18 H60:0.261 regime:LATERALE
+2026-12-23 02:44:09,758 [INFO] [683/701] XT01.MI → BUY2 score:74 H60:0.353 regime:SALITA
+2026-12-23 02:44:09,789 [WARNING] XSCU.DE: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/XSCU.DE?interval=1d&period1=1734921847&period2=1797993847&events=history&includeAdjustedClose=true
+2026-12-23 02:44:09,852 [INFO] [684/701] XTC5.MI → SELL score:16 H60:0.251 regime:LATERALE
+2026-12-23 02:44:09,944 [INFO] [685/701] XTIP.MI → WATCH score:84 H60:0.334 regime:SALITA
+2026-12-23 02:44:10,031 [INFO] [686/701] XUSA.MI → SELL score:19 H60:0.117 regime:LATERALE
+2026-12-23 02:44:10,162 [INFO] [687/701] XUTC.MI → RANGING score:54 H60:0.212 regime:TRANSIZIONE
+2026-12-23 02:44:10,193 [WARNING] XSND.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/XSND.MI?interval=1d&period1=1734921848&period2=1797993848&events=history&includeAdjustedClose=true
+2026-12-23 02:44:10,256 [INFO] [688/701] XWTS.MI → BUY2 score:72 H60:0.543 regime:LATERALE
+2026-12-23 02:44:10,347 [INFO] [689/701] XXSC.MI → RANGING score:9 H60:0.346 regime:LATERALE
+2026-12-23 02:44:10,405 [WARNING] XYP0.MI: attempt 1 — 'timestamp'
+2026-12-23 02:44:10,942 [WARNING] XDWE.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/XDWE.DE?interval=1d&period1=1734921844&period2=1797993844&events=history&includeAdjustedClose=true
+2026-12-23 02:44:11,451 [WARNING] XDWK.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/XDWK.DE?interval=1d&period1=1734921845&period2=1797993845&events=history&includeAdjustedClose=true
+2026-12-23 02:44:11,582 [WARNING] XDWR.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/XDWR.DE?interval=1d&period1=1734921845&period2=1797993845&events=history&includeAdjustedClose=true
+2026-12-23 02:44:12,086 [WARNING] XESF.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/XESF.DE?interval=1d&period1=1734921845&period2=1797993845&events=history&includeAdjustedClose=true
+2026-12-23 02:44:12,126 [WARNING] XESK.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/XESK.DE?interval=1d&period1=1734921845&period2=1797993845&events=history&includeAdjustedClose=true
+2026-12-23 02:44:12,463 [WARNING] XYP0.MI: attempt 2 — 'timestamp'
+2026-12-23 02:44:12,543 [WARNING] XJPN.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/XJPN.DE?interval=1d&period1=1734921846&period2=1797993846&events=history&includeAdjustedClose=true
+2026-12-23 02:44:13,883 [WARNING] XSCU.DE: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/XSCU.DE?interval=1d&period1=1734921847&period2=1797993847&events=history&includeAdjustedClose=true
+2026-12-23 02:44:14,279 [WARNING] XSND.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/XSND.MI?interval=1d&period1=1734921848&period2=1797993848&events=history&includeAdjustedClose=true
+2026-12-23 02:44:15,261 [WARNING] YODA.MI: attempt 1 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/YODA.MI?interval=1d&period1=1734921855&period2=1797993855&events=history&includeAdjustedClose=true
+2026-12-23 02:44:16,481 [WARNING] XYP0.MI: attempt 3 — 'timestamp'
+2026-12-23 02:44:17,075 [INFO] [692/701] ZINC.MI → RANGING score:69 H60:0.28 regime:LATERALE
+2026-12-23 02:44:17,320 [WARNING] YODA.MI: attempt 2 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/YODA.MI?interval=1d&period1=1734921855&period2=1797993855&events=history&includeAdjustedClose=true
+2026-12-23 02:44:21,381 [WARNING] YODA.MI: attempt 3 — 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/YODA.MI?interval=1d&period1=1734921855&period2=1797993855&events=history&includeAdjustedClose=true
+2026-12-23 02:44:27,411 [INFO] signals.json scritto: 530 ETF
+2026-12-23 02:44:27,460 [INFO] signals_history.json scritto: 545 ticker
+2026-12-23 02:44:27,460 [INFO] === FINE in 211s · OK:530 SKIP:171 ERR:0 ===
+2026-12-23 02:44:27,460 [INFO] Regime distribution: {'RIBASSO': 50, 'LATERALE': 277, 'SALITA': 74, 'TRANSIZIONE': 129}
